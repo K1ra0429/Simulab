@@ -54,3 +54,4 @@ src/index.css                 # стили приложения
 public/formula-library.json   # база научных формул
 ```
 "# Simulab" 
+"# Simulab" 
