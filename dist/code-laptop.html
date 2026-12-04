@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Red code laptop</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #080001; overflow: hidden; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="Laptop with a glowing code icon inside red orbit rings"></canvas>
+<script>
+(function () {
+'use strict';
+
+const cv = document.getElementById('c');
+const ctx = cv.getContext('2d');
+const TAU = Math.PI * 2;
+const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let W = 1, H = 1, dpr = 1;
+function resize() {
+  dpr = Math.min(window.devicePixelRatio || 1, 2);
+  W = Math.max(innerWidth, 1); H = Math.max(innerHeight, 1);
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+}
+addEventListener('resize', resize); resize();
+
+/* ---------- input ---------- */
+const mouse = { x: 0, y: 0, tx: 0, ty: 0 };
+let boost = 0;
+const ripples = [];
+addEventListener('pointermove', e => {
+  mouse.tx = (e.clientX / W) * 2 - 1; mouse.ty = (e.clientY / H) * 2 - 1;
+});
+document.addEventListener('mouseleave', () => { mouse.tx = 0; mouse.ty = 0; });
+addEventListener('pointerdown', () => { boost = 1; ripples.push({ t0: time }); });
+
+/* ---------- geometry (virtual units, origin = laptop centre) ---------- */
+const SCR  = { top: -158, bot: 34, htop: 148, hbot: 164 };   // screen trapezoid
+const BASE = { top: 34,   bot: 98, htop: 172, hbot: 214 };   // keyboard deck
+function P(u, v) {                                            // screen uv -> xy
+  const hw = SCR.htop + (SCR.hbot - SCR.htop) * v;
+  return [(u - 0.5) * 2 * hw, SCR.top + (SCR.bot - SCR.top) * v];
+}
+function B(u, v) {                                            // deck uv -> xy
+  const hw = BASE.htop + (BASE.hbot - BASE.htop) * v;
+  return [(u - 0.5) * 2 * hw, BASE.top + (BASE.bot - BASE.top) * v];
+}
+function poly(pts) {
+  ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]);
+  for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]);
+  ctx.closePath();
+}
+function quadUV(map, u0, u1, v0, v1) { return [map(u0, v0), map(u1, v0), map(u1, v1), map(u0, v1)]; }
+
+/* ---------- fake code on the screen ---------- */
+const rnd = (function () { let s = 11; return () => (s = (s * 16807) % 2147483647) / 2147483647; })();
+const PAL = { k: '#ff4a40', f: '#ffb3aa', s: '#ff9d52', c: '#6a5156', p: '#b79a9f' };
+const KINDS = ['k', 'f', 's', 'c', 'p', 'p', 'f'];
+const LINES = [];
+for (let i = 0; i < 17; i++) {
+  const indent = [0, 1, 1, 2, 2, 1, 0, 1][i % 8];
+  const segs = [];
+  const n = 2 + Math.floor(rnd() * 4);
+  for (let j = 0; j < n; j++) segs.push({ w: 0.04 + rnd() * 0.15, c: KINDS[Math.floor(rnd() * KINDS.length)] });
+  LINES.push({ indent, segs, len: segs.reduce((a, s) => a + s.w + 0.018, 0) });
+}
+
+/* ---------- orbit rings ---------- */
+const RINGS = [
+  { rx: 285, ry: 78,  rot: -0.30, sp:  0.55, ph: 0.0, w: 1.3, dots: 2 },
+  { rx: 255, ry: 112, rot:  0.26, sp: -0.42, ph: 2.0, w: 1.0, dots: 2 },
+  { rx: 290, ry: 46,  rot:  0.04, sp:  0.33, ph: 4.0, w: 0.9, dots: 1 },
+  { rx: 205, ry: 140, rot: -0.55, sp: -0.30, ph: 1.0, w: 0.8, dots: 1 },
+];
+const RING_CY = -10;
+
+/* ---------- dust ---------- */
+const dust = [];
+for (let i = 0; i < 70; i++) dust.push({ x: rnd(), y: rnd(), z: 0.3 + rnd() * 0.9, tw: rnd() * TAU, s: 0.8 + rnd() * 2, v: 0.004 + rnd() * 0.012 });
+
+/* ---------- drawing ---------- */
+let S = 1, K = 1, time = 0;
+
+function drawBackground() {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = '#080001'; ctx.fillRect(0, 0, W, H);
+  const g = ctx.createRadialGradient(W * 0.47, H * 0.5, 0, W * 0.47, H * 0.5, Math.max(W, H) * 0.55);
+  g.addColorStop(0, 'rgba(120,8,14,' + (0.38 + boost * 0.12) + ')');
+  g.addColorStop(0.55, 'rgba(50,2,6,.25)');
+  g.addColorStop(1, 'rgba(8,0,1,0)');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.globalCompositeOperation = 'lighter';
+  for (const d of dust) {
+    d.y -= d.v * 0.016; if (d.y < -0.02) { d.y = 1.02; d.x = rnd(); }
+    const a = (0.25 + 0.35 * Math.sin(time * 1.3 + d.tw)) * (0.4 + d.z * 0.5);
+    ctx.fillStyle = 'rgba(255,70,55,' + Math.max(a, 0) + ')';
+    ctx.beginPath(); ctx.arc(d.x * W - mouse.x * 10 * d.z, d.y * H, d.s * d.z, 0, TAU); ctx.fill();
+  }
+  ctx.globalCompositeOperation = 'source-over';
+}
+
+function ringPoint(R, th, rot, rx) {
+  const x = rx * Math.cos(th), y = R.ry * Math.sin(th);
+  return [x * Math.cos(rot) - y * Math.sin(rot), x * Math.sin(rot) + y * Math.cos(rot) + RING_CY];
+}
+
+function drawRings(front) {
+  for (const R of RINGS) {
+    const rot = R.rot + Math.sin(time * 0.25 + R.ph) * 0.07;
+    const rx = R.rx * (1 + Math.sin(time * 0.4 + R.ph) * 0.02);
+    ctx.beginPath();
+    ctx.ellipse(0, RING_CY, rx, R.ry, rot, front ? 0 : Math.PI, front ? Math.PI : TAU);
+    ctx.strokeStyle = front ? 'rgba(255,72,56,' + (0.75 + boost * 0.25) + ')' : 'rgba(255,60,50,.30)';
+    ctx.lineWidth = R.w * 1.5;
+    ctx.shadowColor = '#ff2a20'; ctx.shadowBlur = (front ? 10 : 4) * K;
+    ctx.stroke();
+    ctx.shadowBlur = 0;
+    const dir = R.sp < 0 ? -1 : 1;
+    for (let k = 0; k < R.dots; k++) {
+      const th0 = R.ph + R.sp * time + k * Math.PI;
+      for (let i = 0; i < 16; i++) {
+        const th = th0 - dir * i * 0.04;
+        const isFront = Math.sin(th) > 0;
+        if (isFront !== front) continue;
+        const p = ringPoint(R, th, rot, rx);
+        const a = (1 - i / 16);
+        ctx.globalCompositeOperation = 'lighter';
+        ctx.fillStyle = 'rgba(255,' + (90 + Math.round(a * 120)) + ',' + (70 + Math.round(a * 100)) + ',' + (a * 0.9) + ')';
+        ctx.beginPath(); ctx.arc(p[0], p[1], (1 + a * 2.4) * (front ? 1.15 : 0.85), 0, TAU); ctx.fill();
+        ctx.globalCompositeOperation = 'source-over';
+      }
+    }
+  }
+}
+
+function drawFloorGlow() {
+  ctx.save();
+  ctx.translate(0, 116); ctx.scale(1, 0.13);
+  const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 270);
+  const a = 0.38 + boost * 0.2;
+  g.addColorStop(0, 'rgba(255,40,30,' + a + ')'); g.addColorStop(0.5, 'rgba(200,20,20,' + a * 0.4 + ')'); g.addColorStop(1, 'rgba(120,0,0,0)');
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, 270, 0, TAU); ctx.fill();
+  ctx.restore();
+}
+
+function drawScreenGlow() {
+  const c = P(0.5, 0.5);
+  const g = ctx.createRadialGradient(c[0], c[1], 20, c[0], c[1], 260);
+  g.addColorStop(0, 'rgba(255,30,25,' + (0.2 + boost * 0.12) + ')'); g.addColorStop(1, 'rgba(255,30,25,0)');
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.fillStyle = g; ctx.fillRect(c[0] - 270, c[1] - 270, 540, 540);
+  ctx.globalCompositeOperation = 'source-over';
+}
+
+function drawBase() {
+  const A = [-BASE.htop, BASE.top], Bp = [BASE.htop, BASE.top], C = [BASE.hbot, BASE.bot], D = [-BASE.hbot, BASE.bot];
+  // top face
+  const g = ctx.createLinearGradient(0, BASE.top, 0, BASE.bot);
+  g.addColorStop(0, '#2d2428'); g.addColorStop(1, '#151013');
+  poly([A, Bp, C, D]); ctx.fillStyle = g; ctx.fill();
+  ctx.strokeStyle = 'rgba(255,80,70,.28)'; ctx.lineWidth = 1; ctx.stroke();
+  // screen light on the deck
+  const lg = ctx.createLinearGradient(0, BASE.top, 0, BASE.top + 36);
+  lg.addColorStop(0, 'rgba(255,40,30,' + (0.16 + boost * 0.1) + ')'); lg.addColorStop(1, 'rgba(255,40,30,0)');
+  poly([A, Bp, B(1, 0.55), B(0, 0.55)]); ctx.fillStyle = lg; ctx.fill();
+  // keys
+  const rows = 5, cols = 14, uA = 0.07, uW = 0.86, vA = 0.08, vH = 0.54;
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const u0 = uA + c * (uW / cols), du = (uW / cols) * 0.8;
+      const v0 = vA + r * (vH / rows), dv = (vH / rows) * 0.7;
+      poly(quadUV(B, u0, u0 + du, v0, v0 + dv));
+      const lit = Math.sin(time * 1.7 + r * 3.1 + c * 1.3) > 0.94;
+      ctx.fillStyle = lit ? 'rgba(255,60,50,.75)' : '#0d090b'; ctx.fill();
+    }
+  }
+  // trackpad
+  poly(quadUV(B, 0.37, 0.63, 0.68, 0.93)); ctx.fillStyle = '#1b1317'; ctx.fill();
+  ctx.strokeStyle = 'rgba(255,80,70,.25)'; ctx.stroke();
+  // front lip + neon edge
+  poly([D, C, [BASE.hbot - 2, BASE.bot + 8], [-BASE.hbot + 2, BASE.bot + 8]]); ctx.fillStyle = '#0d090b'; ctx.fill();
+  ctx.beginPath(); ctx.moveTo(D[0], D[1]); ctx.lineTo(C[0], C[1]);
+  ctx.strokeStyle = 'rgba(255,60,50,.9)'; ctx.lineWidth = 1.6; ctx.shadowColor = '#ff2a20'; ctx.shadowBlur = 12 * K; ctx.stroke(); ctx.shadowBlur = 0;
+  // hinge
+  poly([[-SCR.hbot - 4, SCR.bot - 2], [SCR.hbot + 4, SCR.bot - 2], [BASE.htop, BASE.top + 3], [-BASE.htop, BASE.top + 3]]);
+  ctx.fillStyle = '#0a0709'; ctx.fill();
+}
+
+function fillQ(u0, u1, v0, v1, col, alpha) {
+  poly(quadUV(P, u0, u1, v0, v1)); ctx.globalAlpha = alpha; ctx.fillStyle = col; ctx.fill(); ctx.globalAlpha = 1;
+}
+
+function drawCode() {
+  const N = LINES.length, cycle = N + 7;
+  const prog = (time * (reduce ? 1 : 4.2)) % cycle;
+  const fade = prog > N + 3 ? Math.max(0, 1 - (prog - N - 3) / 3) : 1;
+  const u0 = 0.075, vs = 0.0525, v0 = 0.07, bh = 0.02;
+  for (let i = 0; i < N; i++) {
+    const f = Math.max(0, Math.min(1, prog - i)); if (f <= 0) continue;
+    const L = LINES[i], v = v0 + i * vs;
+    fillQ(0.03, 0.046, v, v + bh, '#ff7a6e', 0.18 * fade);
+    let u = u0 + L.indent * 0.045; const limit = u + L.len * f;
+    for (const s of L.segs) {
+      if (u >= limit) break;
+      fillQ(u, Math.min(u + s.w, limit), v, v + bh, PAL[s.c], 0.55 * fade);
+      u += s.w + 0.018;
+    }
+  }
+  if (prog < N && Math.sin(time * 7) > -0.2) {
+    const ci = Math.floor(prog), L = LINES[ci], f = prog - ci;
+    const u = u0 + L.indent * 0.045 + L.len * f;
+    fillQ(u, u + 0.014, v0 + ci * vs - 0.006, v0 + ci * vs + bh + 0.006, '#ff5a4d', 0.9);
+  }
+  // soft sweep
+  const sv = (time * 0.18) % 1.3 - 0.15;
+  fillQ(0, 1, Math.max(0, sv), Math.min(1, sv + 0.12), '#ff3a30', 0.045);
+}
+
+function drawIcon() {
+  const bob = Math.sin(time * 1.4) * 0.012;
+  const pulse = 0.78 + 0.22 * Math.sin(time * 2.2) + boost * 0.5;
+  const c = P(0.5, 0.45 + bob);
+  const rg = ctx.createRadialGradient(c[0], c[1], 0, c[0], c[1], 115);
+  rg.addColorStop(0, 'rgba(255,40,30,' + 0.4 * pulse + ')'); rg.addColorStop(1, 'rgba(255,40,30,0)');
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(c[0], c[1], 115, 0, TAU); ctx.fill();
+  ctx.globalCompositeOperation = 'source-over';
+  const paths = [
+    [[0.36, 0.28], [0.26, 0.45], [0.36, 0.62]],
+    [[0.545, 0.255], [0.455, 0.645]],
+    [[0.64, 0.28], [0.74, 0.45], [0.64, 0.62]],
+  ];
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  const passes = [
+    { w: 9, col: '#ff1f1a', blur: 30 * pulse },
+    { w: 3, col: '#ffc4bc', blur: 6 },
+  ];
+  for (const p of passes) {
+    ctx.lineWidth = p.w; ctx.strokeStyle = p.col; ctx.shadowColor = '#ff2a20'; ctx.shadowBlur = p.blur * K;
+    for (const path of paths) {
+      ctx.beginPath();
+      path.forEach((q, i) => { const pt = P(q[0], q[1] + bob); if (i) ctx.lineTo(pt[0], pt[1]); else ctx.moveTo(pt[0], pt[1]); });
+      ctx.stroke();
+    }
+  }
+  ctx.shadowBlur = 0;
+}
+
+function drawScreen() {
+  const outer = [P(-0.035, -0.05), P(1.035, -0.05), P(1.035, 1.055), P(-0.035, 1.055)];
+  const bg = ctx.createLinearGradient(0, SCR.top, 0, SCR.bot);
+  bg.addColorStop(0, '#201619'); bg.addColorStop(1, '#0e0a0c');
+  poly(outer); ctx.fillStyle = bg; ctx.fill();
+  ctx.strokeStyle = 'rgba(255,62,52,.6)'; ctx.lineWidth = 1.5; ctx.shadowColor = '#ff2a20'; ctx.shadowBlur = 10 * K; ctx.stroke(); ctx.shadowBlur = 0;
+  // camera dot
+  const cam = P(0.5, -0.025); ctx.fillStyle = '#4a3a3f'; ctx.beginPath(); ctx.arc(cam[0], cam[1], 1.6, 0, TAU); ctx.fill();
+  // display
+  const inner = [P(0, 0), P(1, 0), P(1, 1), P(0, 1)];
+  const dg = ctx.createLinearGradient(0, SCR.top, 0, SCR.bot);
+  dg.addColorStop(0, '#12060b'); dg.addColorStop(1, '#070305');
+  poly(inner); ctx.fillStyle = dg; ctx.fill();
+  ctx.save(); poly(inner); ctx.clip();
+  drawCode();
+  drawIcon();
+  ctx.restore();
+}
+
+function drawRipples() {
+  const c = P(0.5, 0.45);
+  for (let i = ripples.length - 1; i >= 0; i--) {
+    const age = time - ripples[i].t0;
+    if (age > 1.4) { ripples.splice(i, 1); continue; }
+    ctx.beginPath(); ctx.arc(c[0], c[1], 20 + age * 240, 0, TAU);
+    ctx.strokeStyle = 'rgba(255,70,55,' + (1 - age / 1.4) * 0.7 + ')'; ctx.lineWidth = 2;
+    ctx.shadowColor = '#ff2a20'; ctx.shadowBlur = 8 * K; ctx.stroke(); ctx.shadowBlur = 0;
+  }
+}
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.max(0, Math.min(0.05, (now - last) / 1000)); last = now;
+  time += dt * (reduce ? 0.2 : 1);
+  boost = Math.max(0, boost - dt * 1.2);
+  mouse.x += (mouse.tx - mouse.x) * Math.min(1, dt * 4);
+  mouse.y += (mouse.ty - mouse.y) * Math.min(1, dt * 4);
+
+  S = Math.min(W / 760, H / 340); K = S * dpr;
+  const cx = W * 0.47, cy = H * 0.5 + 26 * S;
+
+  drawBackground();
+
+  // rings sit slightly further back than the laptop -> opposite parallax
+  ctx.setTransform(dpr * S, 0, 0, dpr * S, (cx - mouse.x * 8 * S) * dpr, (cy - mouse.y * 4 * S) * dpr);
+  drawRings(false);
+
+  ctx.setTransform(dpr * S, 0, 0, dpr * S, (cx + mouse.x * 8 * S) * dpr, (cy + mouse.y * 5 * S) * dpr);
+  drawFloorGlow();
+  drawScreenGlow();
+  drawBase();
+  drawScreen();
+  drawRipples();
+
+  ctx.setTransform(dpr * S, 0, 0, dpr * S, (cx - mouse.x * 8 * S) * dpr, (cy - mouse.y * 4 * S) * dpr);
+  drawRings(true);
+
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

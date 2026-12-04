@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Красная ДНК</title>
+<style>
+  html, body { margin:0; height:100%; background:#080001; overflow:hidden; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+  canvas { position:fixed; inset:0; width:100%; height:100%; display:block; touch-action:none; cursor:grab; }
+  canvas.pointer { cursor:pointer; }
+  canvas.drag { cursor:grabbing; }
+  #ui { position:fixed; left:14px; top:14px; width:200px; padding:10px 12px 12px; color:#ffb9b2; font-size:12.5px;
+        background:rgba(28,0,3,.55); border:1px solid rgba(255,60,45,.35); border-radius:12px;
+        backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); user-select:none; }
+  #ui b { display:flex; justify-content:space-between; align-items:center; font-weight:600; letter-spacing:.02em; }
+  #ui button { background:none; border:0; color:#ff8a80; font-size:16px; cursor:pointer; padding:0 2px; }
+  #ui label { display:block; margin:9px 0 2px; opacity:.9; }
+  #ui input[type=range] { width:100%; accent-color:#ff2b1f; }
+  #ui.min .body { display:none; }
+  #hint { position:fixed; left:0; right:0; bottom:12px; text-align:center; font-size:12px; color:rgba(255,130,120,.6);
+          pointer-events:none; text-shadow:0 0 8px #000; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="ui">
+  <b>ДНК <button id="min" title="Свернуть">–</button></b>
+  <div class="body">
+    <label>Скорость вращения</label><input id="speed" type="range" min="0" max="3" step="0.05" value="1">
+    <label>Свечение</label><input id="glow" type="range" min="0" max="2" step="0.05" value="1">
+    <label>Глубина (параллакс)</label><input id="par" type="range" min="0" max="2" step="0.05" value="1">
+    <label>Цвет</label><input id="hue" type="range" min="0" max="1" step="0.005" value="0">
+  </div>
+</div>
+<div id="hint">Води мышью — спираль наклоняется · тяни · клик по нуклеотиду — вспышка · клик в любом месте — волна света</div>
+
+<script>
+(function () {
+'use strict';
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const $ = id => document.getElementById(id);
+const ui = { speed: $('speed'), glow: $('glow'), par: $('par'), hue: $('hue') };
+
+let W = 0, H = 0, dpr = 1;
+function resize() {
+  dpr = Math.min(window.devicePixelRatio || 1, 2);
+  W = Math.max(innerWidth, 1); H = Math.max(innerHeight, 1);
+  canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+}
+addEventListener('resize', resize); resize();
+
+/* ---------- модель ---------- */
+const SAMPLES = 176;          // точек вдоль оси
+const RUNG_EVERY = 4;         // каждая 4-я точка — пара оснований
+const TURNS = 3.1;            // количество витков
+// пары оснований: A–T, T–A, G–C, C–G (оттенки красно-оранжевой гаммы)
+const BASE_HUE = [352, 4, 16, 340];
+const BASE_PAIR = [1, 0, 3, 2];
+const rungs = [];
+for (let k = 0; k * RUNG_EVERY <= SAMPLES; k++) {
+  rungs.push({ type: Math.floor(Math.random() * 4), flash: 0 });
+}
+
+/* ---------- состояние ---------- */
+let time = 0, phase = 0;
+const mouse = { nx: 0, ny: 0, inside: false, down: false };
+const tilt = { x: 0, y: 0 };
+const cam = { rx: 0, ry: 0 };
+const pulses = [];            // световые волны вдоль спирали: { pos, dir, t }
+const ripples = [];           // кольца от кликов: { x, y, t }
+const sparks = [];
+const dust = [];
+for (let i = 0; i < 90; i++) {
+  dust.push({ x: Math.random(), y: Math.random(), z: 0.3 + Math.random() * 0.9, vx: (Math.random() - .5) * 0.01, vy: -(0.01 + Math.random() * 0.03), tw: Math.random() * 6.28, size: 1 + Math.random() * 2.6 });
+}
+let nextPulse = 0.8;
+let hitList = [];
+
+/* ---------- ввод ---------- */
+function pt(e) { const r = canvas.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+let downAt = null, lastP = null;
+canvas.addEventListener('pointerdown', e => {
+  canvas.setPointerCapture(e.pointerId); mouse.down = true; canvas.classList.add('drag');
+  downAt = pt(e); lastP = downAt.slice();
+});
+function hitTest(p) {
+  let best = null, bd = 1e9;
+  for (const h of hitList) {
+    const d = Math.hypot(p[0] - h.x, p[1] - h.y);
+    if (d < Math.max(h.r * 1.5, 16) && d < bd) { best = h; bd = d; }
+  }
+  return best;
+}
+canvas.addEventListener('pointermove', e => {
+  const p = pt(e);
+  mouse.nx = (p[0] / W) * 2 - 1; mouse.ny = (p[1] / H) * 2 - 1; mouse.inside = true;
+  if (mouse.down && lastP) {
+    tilt.x = Math.max(-1.3, Math.min(1.3, tilt.x + (p[0] - lastP[0]) / W * 3));
+    tilt.y = Math.max(-1.3, Math.min(1.3, tilt.y + (p[1] - lastP[1]) / H * 3));
+    lastP = p;
+  }
+  canvas.classList.toggle('pointer', !!hitTest(p) && !mouse.down);
+});
+canvas.addEventListener('pointerup', e => {
+  mouse.down = false; canvas.classList.remove('drag');
+  const p = pt(e);
+  if (downAt && Math.hypot(p[0] - downAt[0], p[1] - downAt[1]) < 8) {
+    const h = hitTest(p);
+    if (h) {
+      rungs[h.rung].flash = 1;
+      burst(h.x, h.y, 30, 260);
+      pulses.push({ pos: h.u, dir: 1, t: time }, { pos: h.u, dir: -1, t: time });
+    } else {
+      ripples.push({ x: p[0], y: p[1], t: time });
+      burst(p[0], p[1], 14, 170);
+      pulses.push({ pos: Math.max(0, Math.min(1, p[0] / W)), dir: 1, t: time }, { pos: Math.max(0, Math.min(1, p[0] / W)), dir: -1, t: time });
+    }
+  }
+  downAt = null;
+});
+canvas.addEventListener('pointerleave', () => { mouse.inside = false; });
+$('min').onclick = () => $('ui').classList.toggle('min');
+if (/[?&]embed/.test(location.search)) { $('ui').classList.add('min'); $('hint').style.display = 'none'; const st = document.createElement('style'); st.textContent = '#ui.min{width:auto;padding:5px 9px;opacity:.55;transition:opacity .2s}#ui.min:hover{opacity:1}'; document.head.appendChild(st); }
+
+function burst(x, y, n, spd) {
+  for (let i = 0; i < n; i++) {
+    const a = Math.random() * Math.PI * 2, s = (0.3 + Math.random()) * spd;
+    sparks.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, life: 0.7 + Math.random() * 0.8, max: 1.5, size: 2 + Math.random() * 3.5 });
+  }
+}
+
+/* ---------- рисование ---------- */
+function hsl(h, s, l, a) { return 'hsla(' + (((h % 360) + 360) % 360).toFixed(1) + ',' + s + '%,' + l + '%,' + a.toFixed(3) + ')'; }
+
+function drawBackground(glow, hueDeg) {
+  ctx.globalCompositeOperation = 'source-over';
+  ctx.fillStyle = '#080001'; ctx.fillRect(0, 0, W, H);
+  const cx = W * (0.5 + Math.sin(time * 0.2) * 0.04), cy = H * 0.5;
+  let g = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.max(W, H) * 0.62);
+  g.addColorStop(0, hsl(352 + hueDeg, 90, 16, 0.55 * Math.min(glow, 1.4) + 0.1));
+  g.addColorStop(0.55, hsl(350 + hueDeg, 90, 8, 0.4));
+  g.addColorStop(1, 'rgba(8,0,1,0)');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // мягкая сетка, как в остальных заставках
+  ctx.strokeStyle = hsl(352 + hueDeg, 90, 55, 0.035); ctx.lineWidth = 1;
+  const step = 46; ctx.beginPath();
+  for (let x = (time * 4) % step; x < W; x += step) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
+  for (let y = 0; y < H; y += step) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
+  ctx.stroke();
+}
+
+function orb(x, y, r, h, s, l, a, glow) {
+  const g = ctx.createRadialGradient(x - r * 0.32, y - r * 0.32, r * 0.08, x, y, r);
+  g.addColorStop(0, hsl(h, s, Math.min(96, l + 34), a));
+  g.addColorStop(0.5, hsl(h, s, l, a));
+  g.addColorStop(1, hsl(h, s, l * 0.42, a));
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill();
+  if (glow > 0.01) {
+    const R = r * 3.4;
+    const hg = ctx.createRadialGradient(x, y, r * 0.5, x, y, R);
+    hg.addColorStop(0, hsl(h, 100, 55, Math.min(0.9, 0.42 * glow * a)));
+    hg.addColorStop(1, hsl(h, 100, 50, 0));
+    ctx.fillStyle = hg; ctx.beginPath(); ctx.arc(x, y, R, 0, 6.2832); ctx.fill();
+  }
+}
+
+let last = performance.now();
+function frame(now) {
+  requestAnimationFrame(frame);
+  const dt = Math.min((now - last) / 1000, 0.05); last = now; time += dt;
+  const speed = parseFloat(ui.speed.value), glow = parseFloat(ui.glow.value);
+  const par = parseFloat(ui.par.value), hueDeg = parseFloat(ui.hue.value) * 360;
+
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  drawBackground(glow, hueDeg);
+
+  phase += dt * 0.9 * speed;
+
+  // камера: мышь + дрейф + перетаскивание
+  tilt.x *= Math.exp(-dt * 0.45); tilt.y *= Math.exp(-dt * 0.45);
+  const tx = ((mouse.inside ? mouse.nx : 0) * (mouse.down ? 1.5 : 1) * 0.32 + Math.sin(time * 0.31) * 0.12 + tilt.x * 0.6) * par;
+  const ty = ((mouse.inside ? mouse.ny : 0) * (mouse.down ? 1.5 : 1) * 0.22 + Math.cos(time * 0.23) * 0.08 + tilt.y * 0.6) * par;
+  cam.ry += (tx - cam.ry) * Math.min(1, dt * 3.5);
+  cam.rx += (ty - cam.rx) * Math.min(1, dt * 3.5);
+
+  // автоматические световые волны
+  if (time > nextPulse) { pulses.push({ pos: 0, dir: 1, t: time }); nextPulse = time + 4.2; }
+  for (let i = pulses.length - 1; i >= 0; i--) {
+    const p = pulses[i]; if ((time - p.t) * 0.42 > 1.4) pulses.splice(i, 1);
+  }
+  function pulseAt(u) {
+    let v = 0;
+    for (const p of pulses) {
+      const c = p.pos + p.dir * (time - p.t) * 0.42, x = (u - c) / 0.07;
+      v += Math.exp(-x * x);
+    }
+    return Math.min(v, 1.4);
+  }
+
+  // геометрия
+  const halfLen = Math.min(W * 0.5, H * 1.25);
+  const R = Math.min(H * 0.19, halfLen * 0.22);
+  const f = 1500 / Math.max(par, 0.25);
+  const roll = -0.14 + Math.sin(time * 0.25) * 0.03;
+  const cr = Math.cos(roll), sr = Math.sin(roll);
+  const cy_ = Math.cos(cam.ry), sy_ = Math.sin(cam.ry);
+  const cx_ = Math.cos(cam.rx), sx_ = Math.sin(cam.rx);
+  const ox = W * 0.5, oy = H * 0.5;
+  function xf(x, y, z) {
+    const X = x * cr - y * sr, Y = x * sr + y * cr;
+    const X2 = X * cy_ + z * sy_, Z2 = -X * sy_ + z * cy_;
+    const Y3 = Y * cx_ - Z2 * sx_, Z3 = Y * sx_ + Z2 * cx_;
+    const s = f / (f - Z3);
+    return [ox + X2 * s, oy + Y3 * s, Z3, s];
+  }
+
+  const items = [];
+  hitList = [];
+  const zr = R * 1.2; // для нормализации глубины
+  const A = new Array(SAMPLES + 1), B = new Array(SAMPLES + 1);
+  for (let i = 0; i <= SAMPLES; i++) {
+    const u = i / SAMPLES;
+    const x = (u - 0.5) * 2 * halfLen;
+    const th = u * TURNS * Math.PI * 2 + phase;
+    const ya = Math.cos(th) * R, za = Math.sin(th) * R;
+    A[i] = xf(x, ya, za); B[i] = xf(x, -ya, -za);
+  }
+
+  for (let i = 0; i < SAMPLES; i++) {
+    const u = (i + 0.5) / SAMPLES, pl = pulseAt(u);
+    // остов обеих цепей
+    items.push({ z: (A[i][2] + A[i + 1][2]) / 2, k: 0, a: A[i], b: A[i + 1], h: 352, pl });
+    items.push({ z: (B[i][2] + B[i + 1][2]) / 2, k: 0, a: B[i], b: B[i + 1], h: 18, pl });
+  }
+  for (let i = 0, r = 0; i <= SAMPLES; i += RUNG_EVERY, r++) {
+    const u = i / SAMPLES, pl = pulseAt(u), rg = rungs[r];
+    const t = rg.type, t2 = BASE_PAIR[t];
+    const a = A[i], b = B[i];
+    const mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2, (a[3] + b[3]) / 2];
+    const boost = Math.min(1.6, pl + rg.flash * 1.2);
+    // перекладина состоит из двух половин разного цвета
+    items.push({ z: (a[2] + mid[2]) / 2, k: 1, a, b: mid, h: BASE_HUE[t], pl: boost });
+    items.push({ z: (b[2] + mid[2]) / 2, k: 1, a: b, b: mid, h: BASE_HUE[t2], pl: boost });
+    // нуклеотиды на остове
+    items.push({ z: a[2] + 0.1, k: 2, p: a, h: BASE_HUE[t], pl: boost, rung: r, u });
+    items.push({ z: b[2] + 0.1, k: 2, p: b, h: BASE_HUE[t2], pl: boost, rung: r, u });
+  }
+  items.sort((p, q) => p.z - q.z);
+
+  ctx.lineCap = 'round';
+  const nearZ = zr, rad = Math.max(R * 0.15, 4);
+  for (const it of items) {
+    const depth = Math.max(0, Math.min(1, (it.z / nearZ + 1) / 2));   // 0 — далеко, 1 — близко
+    const a = 0.35 + 0.65 * depth;
+    if (it.k === 0) {
+      const w = (0.9 + depth * 2.6) * Math.max(R / 90, 0.7);
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.strokeStyle = hsl(it.h + hueDeg, 92, 30 + depth * 22 + it.pl * 18, a);
+      ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(it.a[0], it.a[1]); ctx.lineTo(it.b[0], it.b[1]); ctx.stroke();
+      if (glow > 0.05) {
+        ctx.globalCompositeOperation = 'lighter';
+        ctx.strokeStyle = hsl(it.h + hueDeg, 100, 55, (0.05 + 0.08 * depth + it.pl * 0.22) * glow);
+        ctx.lineWidth = w * 3.2; ctx.beginPath(); ctx.moveTo(it.a[0], it.a[1]); ctx.lineTo(it.b[0], it.b[1]); ctx.stroke();
+      }
+    } else if (it.k === 1) {
+      const w = (0.8 + depth * 1.6) * Math.max(R / 90, 0.7);
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.strokeStyle = hsl(it.h + hueDeg, 95, 38 + depth * 18 + it.pl * 22, a * 0.9);
+      ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(it.a[0], it.a[1]); ctx.lineTo(it.b[0], it.b[1]); ctx.stroke();
+      if (glow > 0.05) {
+        ctx.globalCompositeOperation = 'lighter';
+        ctx.strokeStyle = hsl(it.h + hueDeg, 100, 55, (0.06 + it.pl * 0.3) * glow);
+        ctx.lineWidth = w * 3; ctx.beginPath(); ctx.moveTo(it.a[0], it.a[1]); ctx.lineTo(it.b[0], it.b[1]); ctx.stroke();
+      }
+    } else {
+      const r = rad * it.p[3] * (0.8 + depth * 0.55) * (1 + it.pl * 0.35);
+      ctx.globalCompositeOperation = 'source-over';
+      orb(it.p[0], it.p[1], r, it.h + hueDeg, 92, 38 + depth * 16 + it.pl * 18, a, 0);
+      ctx.globalCompositeOperation = 'lighter';
+      orb(it.p[0], it.p[1], r * 0.01, it.h + hueDeg, 100, 50, 0, glow * (0.35 + depth * 0.55 + it.pl * 0.8));
+      if (depth > 0.45) hitList.push({ x: it.p[0], y: it.p[1], r, rung: it.rung, u: it.u });
+    }
+  }
+
+  ctx.globalCompositeOperation = 'lighter';
+
+  // пыль (параллакс)
+  for (const d of dust) {
+    d.x += d.vx * dt * (1 + speed); d.y += d.vy * dt * (1 + speed); d.tw += dt * 2;
+    if (d.y < -0.05) { d.y = 1.05; d.x = Math.random(); }
+    if (d.x < -0.05) d.x = 1.05; if (d.x > 1.05) d.x = -0.05;
+    const px = d.x * W - cam.ry * 60 * d.z * par, py = d.y * H - cam.rx * 40 * d.z * par;
+    const al = (0.18 + 0.2 * Math.sin(d.tw)) * glow * d.z;
+    const rr = d.size * (2 + d.z * 2.4);
+    const g = ctx.createRadialGradient(px, py, 0, px, py, rr);
+    g.addColorStop(0, hsl(8 + hueDeg, 100, 60, Math.max(al, 0)));
+    g.addColorStop(1, hsl(8 + hueDeg, 100, 50, 0));
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(px, py, rr, 0, 6.2832); ctx.fill();
+  }
+
+  // искры от кликов
+  for (let i = sparks.length - 1; i >= 0; i--) {
+    const p = sparks[i]; p.life -= dt; if (p.life <= 0) { sparks.splice(i, 1); continue; }
+    p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= Math.exp(-dt * 1.6); p.vy = p.vy * Math.exp(-dt * 1.6) + 40 * dt;
+    const k = p.life / p.max, rr = p.size * (1.5 + k * 2.4);
+    const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, rr * 2.4);
+    g.addColorStop(0, hsl(20 + hueDeg, 100, 70, Math.min(1, k * 1.6)));
+    g.addColorStop(1, hsl(8 + hueDeg, 100, 50, 0));
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, rr * 2.4, 0, 6.2832); ctx.fill();
+  }
+
+  // кольца от кликов
+  for (let i = ripples.length - 1; i >= 0; i--) {
+    const r = ripples[i], age = time - r.t;
+    if (age > 2.2) { ripples.splice(i, 1); continue; }
+    const rad2 = age * 360, al = Math.max(0, 1 - age / 2.2) * 0.55 * Math.max(glow, 0.3);
+    ctx.strokeStyle = hsl(6 + hueDeg, 100, 60, al); ctx.lineWidth = 2.2 * (1 - age / 2.2) + 0.6;
+    ctx.beginPath(); ctx.arc(r.x, r.y, rad2, 0, 6.2832); ctx.stroke();
+  }
+
+  // затухание вспышек нуклеотидов
+  for (const r of rungs) r.flash = Math.max(0, r.flash - dt * 0.9);
+
+  // виньетка
+  ctx.globalCompositeOperation = 'source-over';
+  const vg = ctx.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.78);
+  vg.addColorStop(0, 'rgba(8,0,1,0)'); vg.addColorStop(1, 'rgba(8,0,1,0.62)');
+  ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

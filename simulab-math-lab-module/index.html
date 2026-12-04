@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090B10" />
+    <meta name="description" content="SIMULAB's interactive mathematics, physics, and engineering formula workbench with calculators, unit conversion, graphs, and local experiment history." />
+    <title>Lab Studio | SIMULAB</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.MonacoEnvironment = {
+        getWorkerUrl: function () {
+          const worker = 'self.MonacoEnvironment = { baseUrl: "https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/" }; importScripts("https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/base/worker/workerMain.js");';
+          return 'data:text/javascript;charset=utf-8,' + encodeURIComponent(worker);
+        }
+      };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

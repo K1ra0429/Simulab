@@ -1,0 +1,1755 @@
+﻿[
+    {
+        "id":  "alpha-decay",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/alpha-decay",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/alpha-decay/latest/alpha-decay-128.png",
+        "verified":  true,
+        "title":  "Alpha Decay",
+        "tags":  [
+                     "Nuclear Physics",
+                     "Nuclear Decay",
+                     "Half Life",
+                     "Alpha Decay"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "What happens to a nucleus during alpha decay? Watch alpha particles escape from a nucleus and explore how quantum tunneling makes this possible. Discover what half-life means by observing how a sample of atoms decays over time. See how individual decay events are random, yet large samples follow a predictable exponential pattern.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/alpha-decay/latest/alpha-decay_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "atomic-interactions",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/atomic-interactions",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/atomic-interactions/latest/atomic-interactions-128.png",
+        "verified":  true,
+        "title":  "Atomic Interactions",
+        "tags":  [
+                     "Lennard-Jones Potential",
+                     "Pauli Repulsion",
+                     "Atomic Bonding",
+                     "Van der Waals Force",
+                     "Interaction Potential",
+                     "Atomic Interactions"
+                 ],
+        "category":  "Thermodynamics",
+        "description":  "Explore the interactions between various combinations of two atoms. Observe the total force acting on the atoms or the individual attractive and repulsive forces. Customize the attraction to see how changing the atomic diameter and interaction strength affects the interaction.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/atomic-interactions/latest/atomic-interactions_en.html",
+        "categories":  [
+                           "Physics",
+                           "Thermodynamics",
+                           "Forces",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "balancing-act",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/balancing-act",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/balancing-act/latest/balancing-act-128.png",
+        "verified":  true,
+        "title":  "Balancing Act",
+        "tags":  [
+                     "Proportional Reasoning",
+                     "Balance",
+                     "Lever Arm",
+                     "Rotational Equilibrium",
+                     "Torque"
+                 ],
+        "category":  "Motion",
+        "description":  "Play with objects on a teeter totter to learn about balance. Test what you\u0027ve learned by trying the Balance Challenge game.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/balancing-act/latest/balancing-act_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "balloons-and-static-electricity",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/balloons-and-static-electricity",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/balloons-and-static-electricity/latest/balloons-and-static-electricity-128.png",
+        "verified":  true,
+        "title":  "Balloons and Static Electricity",
+        "tags":  [
+                     "Electric Force",
+                     "Electric Charges",
+                     "Static Electricity"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Grab a balloon to explore concepts of static electricity such as charge transfer, attraction, repulsion, and induced charge.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/balloons-and-static-electricity/latest/balloons-and-static-electricity_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "band-structure",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/band-structure",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/band-structure/latest/band-structure-128.png",
+        "verified":  true,
+        "title":  "Band Structure",
+        "tags":  [
+                     "Energy Bands",
+                     "Conductivity",
+                     "Electricity"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "Explore the origin of energy bands in crystals of atoms. The structure of these bands determines how materials conduct electricity.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/band-structure/latest/band-structure_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "bending-light",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/bending-light",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/bending-light/latest/bending-light-128.png",
+        "verified":  true,
+        "title":  "Bending Light",
+        "tags":  [
+                     "Lenses",
+                     "Reflection",
+                     "Prisms",
+                     "Snell\u0027s Law",
+                     "Refraction",
+                     "Light",
+                     "Optics"
+                 ],
+        "category":  "Optics",
+        "description":  "Explore bending of light between two media with different indices of refraction. See how changing from air to water to glass changes the bending angle. Play with prisms of different shapes and make rainbows.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/bending-light/latest/bending-light_en.html",
+        "categories":  [
+                           "Physics",
+                           "Optics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "beta-decay",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/beta-decay",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/beta-decay/latest/beta-decay-128.png",
+        "verified":  true,
+        "title":  "Beta Decay",
+        "tags":  [
+                     "Beta Decay",
+                     "Nuclear Physics",
+                     "Nuclear Decay",
+                     "Half Life"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "Watch beta particles escape from a nucleus. Discover what half-life means by observing how a sample of atoms decays over time. See how individual decay events are random, yet large samples follow a predictable exponential pattern.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/beta-decay/latest/beta-decay_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "blackbody-spectrum",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/blackbody-spectrum",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/blackbody-spectrum/latest/blackbody-spectrum-128.png",
+        "verified":  true,
+        "title":  "Blackbody Spectrum",
+        "tags":  [
+                     "Wien\u0027s Law",
+                     "Planck\u0027s Law",
+                     "Electromagnetic Radiation",
+                     "Astronomy",
+                     "Blackbody",
+                     "Quantum Mechanics"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "How does the blackbody spectrum of the sun compare to visible light? Learn about the blackbody spectrum of Sirius A, the sun, a light bulb, and the earth. Adjust the temperature to see the wavelength and intensity of the spectrum change. View the color of the peak of the spectral curve.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/blackbody-spectrum/latest/blackbody-spectrum_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Optics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "bound-state-superposition",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/bound-state-superposition",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/bound-state-superposition/latest/bound-state-superposition-128.png",
+        "verified":  true,
+        "title":  "Bound State Superposition",
+        "tags":  [
+                     "Quantum Particles",
+                     "Superposition",
+                     "Wave Function"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "Explore the energy eigenstates of quantum \"particles\" bound in potential wells and how superpositions of those states evolve in time through their probability density and wave functions.",
+        "language":  "en",
+        "difficulty":  "University",
+        "url":  "https://phet.colorado.edu/sims/html/bound-state-superposition/latest/bound-state-superposition_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "build-a-nucleus",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/build-a-nucleus",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/build-a-nucleus/latest/build-a-nucleus-128.png",
+        "verified":  true,
+        "title":  "Build a Nucleus",
+        "tags":  [
+                     "Nuclear Shell Model",
+                     "Chart of Nuclides",
+                     "Isotope",
+                     "Nuclear Physics",
+                     "Nuclear Decay"
+                 ],
+        "category":  "Modern Physics",
+        "description":  "How does changing the number of neutrons or protons affect the nuclear species, the stability of a nucleus, and its possible decay mechanisms?  Explore different species, and learn about the common decay paths! Visualize these through the chart of the nuclides and discover the inner energy levels of the nucleus.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/build-a-nucleus/latest/build-a-nucleus_en.html",
+        "categories":  [
+                           "Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "build-an-atom",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/build-an-atom",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom-128.png",
+        "verified":  true,
+        "title":  "Build an Atom",
+        "tags":  [
+                     "Isotope Symbols",
+                     "Atomic Nuclei",
+                     "Atoms",
+                     "Atomic Structure"
+                 ],
+        "category":  "Modern Physics",
+        "description":  "Build an atom out of protons, neutrons, and electrons, and see how the element, charge, and mass change. Then play a game to test your ideas!",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_en.html",
+        "categories":  [
+                           "Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "buoyancy",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/buoyancy",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/buoyancy/latest/buoyancy-128.png",
+        "verified":  true,
+        "title":  "Buoyancy",
+        "tags":  [
+                     "Archimedes\u0027 Principle",
+                     "Balanced Force",
+                     "Density",
+                     "Buoyancy"
+                 ],
+        "category":  "Motion",
+        "description":  "When will objects float, and when will they sink? Learn how buoyancy works and the forces involved by experimenting with objects, like blocks, materials with different shapes, a bottle with substances inside, and blocks in a boat, in a pool with a fluid that can be modified.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/buoyancy/latest/buoyancy_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "buoyancy-basics",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/buoyancy-basics",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/buoyancy-basics/latest/buoyancy-basics-128.png",
+        "verified":  true,
+        "title":  "Buoyancy: Basics",
+        "tags":  [
+                     "Archimedes\u0027 Principle",
+                     "Fluids",
+                     "Density",
+                     "Buoyancy"
+                 ],
+        "category":  "Motion",
+        "description":  "When will objects float, and when will they sink? Learn how buoyancy works by experimenting with different blocks, modifying their volume and mass, and placing them in the pool with fluids of different densities.  Analyze the forces generated when the block is inside the pool, and identify the variables that affect the buoyant force.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/buoyancy-basics/latest/buoyancy-basics_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "calculus-grapher",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/calculus-grapher",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/calculus-grapher/latest/calculus-grapher-128.png",
+        "verified":  true,
+        "title":  "Calculus Grapher",
+        "tags":  [
+                     "Integral",
+                     "Derivative"
+                 ],
+        "category":  "Motion",
+        "description":  "Manipulate a graph of any function and see graphs of its integral, first derivative, and second derivative. Drag the tangent line along the curve, and accumulate area under the curve.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/calculus-grapher/latest/calculus-grapher_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "capacitor-lab-basics",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/capacitor-lab-basics",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/capacitor-lab-basics/latest/capacitor-lab-basics-128.png",
+        "verified":  true,
+        "title":  "Capacitor Lab: Basics",
+        "tags":  [
+                     "Parallel Plate Capacitor",
+                     "Capacitance",
+                     "RC Circuit",
+                     "Circuits"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Explore how a capacitor works! Change the size of the plates and the distance between them. Change the voltage and see charges build up on the plates. View the electric field, and measure the voltage. Connect a charged capacitor to a light bulb and observe a discharging RC circuit.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/capacitor-lab-basics/latest/capacitor-lab-basics_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "charges-and-fields",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/charges-and-fields",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields-128.png",
+        "verified":  true,
+        "title":  "Charges and Fields",
+        "tags":  [
+                     "Electrostatic Potential",
+                     "Equipotential",
+                     "Electric Field",
+                     "Electrostatics",
+                     "Electric Charges",
+                     "Voltage"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Arrange positive and negative charges in space and view the resulting electric field and electrostatic potential. Plot equipotential lines and discover their relationship to the electric field. Create models of dipoles, capacitors, and more!",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "circuit-construction-kit-ac",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/circuit-construction-kit-ac",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/circuit-construction-kit-ac/latest/circuit-construction-kit-ac-128.png",
+        "verified":  true,
+        "title":  "Circuit Construction Kit: AC",
+        "tags":  [
+                     "RLC Circuit",
+                     "AC Circuits",
+                     "Kirchoff\u0027s Law",
+                     "Ohm\u0027s Law"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Experiment with an electronics kit! Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Build circuits with AC voltage sources, batteries, resistors, capacitors, inductors, fuses, and switches. Take measurements with a lifelike ammeter and voltmeter and graph the current and voltage as a function of time. View the circuit as a schematic diagram or switch to a lifelike view.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/circuit-construction-kit-ac/latest/circuit-construction-kit-ac_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "circuit-construction-kit-ac-virtual-lab",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/circuit-construction-kit-ac-virtual-lab",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/circuit-construction-kit-ac-virtual-lab/latest/circuit-construction-kit-ac-virtual-lab-128.png",
+        "verified":  true,
+        "title":  "Circuit Construction Kit: AC - Virtual Lab",
+        "tags":  [
+                     "RLC Circuit",
+                     "AC Circuits",
+                     "Kirchoff\u0027s Law",
+                     "Ohm\u0027s Law"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Do you like Circuit Construction Kit: AC, but want to use only in-line ammeters? This is the sim for you! Experiment with an electronics kit. Build circuits with AC voltage sources, batteries, resistors, capacitors, inductors, fuses, and switches. Take measurements with a lifelike ammeter and voltmeter and graph the current and voltage as a function of time. View the circuit as a schematic diagram or switch to a lifelike view.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/circuit-construction-kit-ac-virtual-lab/latest/circuit-construction-kit-ac-virtual-lab_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "circuit-construction-kit-dc",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc-128.png",
+        "verified":  true,
+        "title":  "Circuit Construction Kit: DC",
+        "tags":  [
+                     "Parallel Circuit",
+                     "Series Circuit",
+                     "Kirchoff\u0027s Law",
+                     "Ohm\u0027s Law"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Experiment with an electronics kit! Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Determine if everyday objects are conductors or insulators, and take measurements with an ammeter and voltmeter. View the circuit as a schematic diagram, or switch to a lifelike view.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "circuit-construction-kit-dc-virtual-lab",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc-virtual-lab",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc-virtual-lab/latest/circuit-construction-kit-dc-virtual-lab-128.png",
+        "verified":  true,
+        "title":  "Circuit Construction Kit: DC - Virtual Lab",
+        "tags":  [
+                     "Parallel Circuit",
+                     "Series Circuit",
+                     "Kirchoff\u0027s Law",
+                     "Ohm\u0027s Law"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Do you like Circuit Construction Kit: DC, but want to use only in-line ammeters? This is the sim for you! Experiment with an electronics kit. Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Determine if everyday objects are conductors or insulators, and take measurements with a lifelike ammeter and voltmeter. View the circuit as a schematic diagram, or switch to a lifelike view.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc-virtual-lab/latest/circuit-construction-kit-dc-virtual-lab_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "collision-lab",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/collision-lab",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/collision-lab/latest/collision-lab-128.png",
+        "verified":  true,
+        "title":  "Collision Lab",
+        "tags":  [
+                     "Conservation of Momentum",
+                     "Elasticity",
+                     "Collisions",
+                     "Conservation of Energy"
+                 ],
+        "category":  "Motion",
+        "description":  "Investigate simple collisions in 1D and more complex collisions in 2D. Experiment with the number of balls, masses, and initial conditions. Vary the elasticity and see how the total momentum and kinetic energy change during collisions.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/collision-lab/latest/collision-lab_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "color-vision",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/color-vision",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/color-vision/latest/color-vision-128.png",
+        "verified":  true,
+        "title":  "Color Vision",
+        "tags":  [
+                     "Rainbows",
+                     "Monochromatic Light",
+                     "White Light",
+                     "Photons"
+                 ],
+        "category":  "Optics",
+        "description":  "Make a whole rainbow by mixing red, green, and blue light. Change the wavelength of a monochromatic beam or filter white light. View the light as a solid beam, or see the individual photons.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_en.html",
+        "categories":  [
+                           "Physics",
+                           "Optics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "coulombs-law",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/coulombs-law",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/coulombs-law/latest/coulombs-law-128.png",
+        "verified":  true,
+        "title":  "Coulomb\u0027s Law",
+        "tags":  [
+                     "Force Pairs",
+                     "Electrostatics",
+                     "Coulomb\u0027s Law",
+                     "Electric Force"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Visualize the electrostatic force that two charges exert on each other. Observe how changing the sign and magnitude of the charges and the distance between them affects the electrostatic force.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/coulombs-law/latest/coulombs-law_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "curve-fitting",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/curve-fitting",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/curve-fitting/latest/curve-fitting-128.png",
+        "verified":  true,
+        "title":  "Curve Fitting",
+        "tags":  [
+                     "Data",
+                     "Error Analysis",
+                     "Polynomials"
+                 ],
+        "category":  null,
+        "description":  "Drag data points and their error bars and watch the best-fit polynomial curve update instantly. You choose the type of fit: linear, quadratic, or cubic. The reduced chi-square statistic shows you when the fit is good. Or you can try to find the best fit by manually adjusting fit parameters.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/curve-fitting/latest/curve-fitting_en.html",
+        "categories":  [
+                           "Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "density",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/density",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/density/latest/density-128.png",
+        "verified":  true,
+        "title":  "Density",
+        "tags":  [
+                     "Archimedes\u0027 Principle",
+                     "Density",
+                     "Mass",
+                     "Volume"
+                 ],
+        "category":  null,
+        "description":  "Why do some materials like wood float in water, and others don’t? Interact with blocks of different materials, including a custom option by modifying their mass and volume, to explore the effect on the density and discover the conditions for sinking or floating in water. Play detective to determine the material of each block by comparing its density with the values in the table.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/density/latest/density_en.html",
+        "categories":  [
+                           "Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "diffusion",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/diffusion",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/diffusion/latest/diffusion-128.png",
+        "verified":  true,
+        "title":  "Diffusion",
+        "tags":  [
+                     "Diffusion",
+                     "Thermodynamics",
+                     "Gas"
+                 ],
+        "category":  "Thermodynamics",
+        "description":  "Mix two gases to explore diffusion! Experiment with concentration, temperature, mass, and radius and determine how these factors affect the rate of diffusion.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/diffusion/latest/diffusion_en.html",
+        "categories":  [
+                           "Physics",
+                           "Thermodynamics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "double-wells-and-covalent-bonds",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/double-wells-and-covalent-bonds",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/double-wells-and-covalent-bonds/latest/double-wells-and-covalent-bonds-128.png",
+        "verified":  true,
+        "title":  "Double Wells and Covalent Bonds",
+        "tags":  [
+                     "Ammonia Molecules",
+                     "Splitting",
+                     "Covalent Bonds",
+                     "Tunneling"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "Explore tunneling splitting in double well potentials. This classic problem describes many physical systems, including covalent bonds, Josephson junctions, and two-state systems such as spin 1/2 particles and ammonia molecules.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/double-wells-and-covalent-bonds/latest/double-wells-and-covalent-bonds_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "energy-forms-and-changes",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/energy-forms-and-changes",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes-128.png",
+        "verified":  true,
+        "title":  "Energy Forms and Changes",
+        "tags":  [
+                     "Heat Conduction",
+                     "Energy Conversion",
+                     "Energy Transfer",
+                     "Energy Systems",
+                     "Conservation of Energy"
+                 ],
+        "category":  "Thermodynamics",
+        "description":  "Explore how heating and cooling iron, brick, water, and olive oil adds or removes energy. See how energy is transferred between objects. Build your own system, with energy sources, changers, and users. Track and visualize how energy flows and changes through your system.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_en.html",
+        "categories":  [
+                           "Physics",
+                           "Thermodynamics",
+                           "Energy"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "energy-skate-park",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/energy-skate-park",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park-128.png",
+        "verified":  true,
+        "title":  "Energy Skate Park",
+        "tags":  [
+                     "Friction",
+                     "Potential Energy",
+                     "Kinetic Energy",
+                     "Conservation of Energy",
+                     "Energy",
+                     "Thermal Energy"
+                 ],
+        "category":  "Energy",
+        "description":  "Learn about the conservation of energy at the skate park! Build tracks, ramps, and jumps for the skater. View the skater\u0027s kinetic energy, potential energy, and thermal energy as they move along the track. Measure the speed and adjust the friction, gravity, and mass.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park_en.html",
+        "categories":  [
+                           "Physics",
+                           "Energy",
+                           "Motion",
+                           "Forces",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "energy-skate-park-basics",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/energy-skate-park-basics",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/energy-skate-park-basics/latest/energy-skate-park-basics-128.png",
+        "verified":  true,
+        "title":  "Energy Skate Park: Basics",
+        "tags":  [
+                     "Friction",
+                     "Potential Energy",
+                     "Kinetic Energy",
+                     "Conservation of Energy",
+                     "Energy",
+                     "Thermal Energy"
+                 ],
+        "category":  "Energy",
+        "description":  "Learn about conservation of energy with a skater gal! Explore different tracks and view the kinetic energy, potential energy and friction as she moves. Build your own tracks, ramps, and jumps for the skater.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/energy-skate-park-basics/latest/energy-skate-park-basics_en.html",
+        "categories":  [
+                           "Physics",
+                           "Energy",
+                           "Motion",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "faradays-electromagnetic-lab",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/faradays-electromagnetic-lab",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab-128.png",
+        "verified":  true,
+        "title":  "Faraday\u0027s Electromagnetic Lab",
+        "tags":  [
+                     "Lenz\u0027s Law",
+                     "Electromotive Force",
+                     "Faraday\u0027s Law",
+                     "Induction"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Experiment with magnets and coils to learn about Faraday\u0027s Law. Measure the direction and magnitude of the magnetic field. Induce a current through the pickup coil to light a bulb and vary magnetic strength, number of loops, and loop area. Explore applications of Faraday’s Law with electromagnets, transformers, and generators.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism",
+                           "Energy",
+                           "Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "faradays-law",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/faradays-law",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law-128.png",
+        "verified":  true,
+        "title":  "Faraday\u0027s Law",
+        "tags":  [
+                     "Magnets",
+                     "Faraday\u0027s Law",
+                     "Magnetic Field"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Investigate Faraday\u0027s law and how a changing magnetic flux can produce a flow of electricity!",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism",
+                           "Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "forces-and-motion-basics",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/forces-and-motion-basics",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics-128.png",
+        "verified":  true,
+        "title":  "Forces and Motion: Basics",
+        "tags":  [
+                     "Newton\u0027s First Law",
+                     "Speed",
+                     "Force",
+                     "Friction",
+                     "Motion"
+                 ],
+        "category":  "Motion",
+        "description":  "Explore the forces at work when pulling against a cart, and pushing a refrigerator, crate, or person. Create an applied force and see how it makes objects move. Change friction and see how it affects the motion of objects.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "fourier-making-waves",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/fourier-making-waves",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/fourier-making-waves/latest/fourier-making-waves-128.png",
+        "verified":  true,
+        "title":  "Fourier: Making Waves",
+        "tags":  [
+                     "Harmonics",
+                     "Conjugate Variables",
+                     "Sound",
+                     "Wave Packets",
+                     "Uncertainty Principle",
+                     "Fourier Series"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "Add up sines or cosines to make waves of different shapes. Discover how changing the amplitudes of different harmonics changes the sound you hear. Play the Wave Game and combine harmonics to match a target waveform. Construct wave packets and explore the effects of changing the spacing between Fourier components and wave packet width.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/fourier-making-waves/latest/fourier-making-waves_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Optics",
+                           "Waves and Sound"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "friction",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/friction",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/friction/latest/friction-128.png",
+        "verified":  true,
+        "title":  "Friction",
+        "tags":  [
+                     "Heat",
+                     "Friction",
+                     "Thermodynamics"
+                 ],
+        "category":  "Thermodynamics",
+        "description":  "Move the Chemistry book and observe what happens.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/friction/latest/friction_en.html",
+        "categories":  [
+                           "Physics",
+                           "Thermodynamics",
+                           "Motion",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "gas-properties",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/gas-properties",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties-128.png",
+        "verified":  true,
+        "title":  "Gas Properties",
+        "tags":  [
+                     "Maxwell-Boltzmann Distribution",
+                     "Kinetic Molecular Theory",
+                     "Diffusion",
+                     "Ideal Gas Law",
+                     "PV Work"
+                 ],
+        "category":  "Thermodynamics",
+        "description":  "Pump gas molecules to a box and see what happens as you change the volume, add or remove heat, and more. Measure the temperature and pressure, and discover how the properties of the gas vary in relation to each other. Examine kinetic energy and speed histograms for light and heavy particles. Explore diffusion and determine how concentration, temperature, mass, and radius affect the rate of diffusion.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/gas-properties/latest/gas-properties_en.html",
+        "categories":  [
+                           "Physics",
+                           "Thermodynamics",
+                           "Energy"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "gases-intro",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/gases-intro",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/gases-intro/latest/gases-intro-128.png",
+        "verified":  true,
+        "title":  "Gases Intro",
+        "tags":  [
+                     "Ideal Gas Law",
+                     "Volume",
+                     "Temperature",
+                     "Pressure"
+                 ],
+        "category":  "Thermodynamics",
+        "description":  "Pump gas molecules to a box and see what happens as you change the volume, add or remove heat, and more. Measure the temperature and pressure, and discover how the properties of the gas vary in relation to each other.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/gases-intro/latest/gases-intro_en.html",
+        "categories":  [
+                           "Physics",
+                           "Thermodynamics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "generator",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/generator",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/generator/latest/generator-128.png",
+        "verified":  true,
+        "title":  "Generator",
+        "tags":  [
+                     "Faraday\u0027s Law",
+                     "Magnetic Field",
+                     "Induction",
+                     "Electricity"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Generate electricity with a spinning bar magnet. Explore the underlying physics of a generator and discover how to maximize the brightness of a light bulb.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/generator/latest/generator_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism",
+                           "Energy",
+                           "Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "geometric-optics",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/geometric-optics",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/geometric-optics/latest/geometric-optics-128.png",
+        "verified":  true,
+        "title":  "Geometric Optics",
+        "tags":  [
+                     "Mirrors",
+                     "Lenses",
+                     "Focal Length",
+                     "Optics"
+                 ],
+        "category":  "Optics",
+        "description":  "How does a lens or mirror form an image? See how light rays are refracted by a lens or reflected by a mirror. Observe how the image changes when you adjust the focal length of the lens, move the object, or move the screen.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/geometric-optics/latest/geometric-optics_en.html",
+        "categories":  [
+                           "Physics",
+                           "Optics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "geometric-optics-basics",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/geometric-optics-basics",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/geometric-optics-basics/latest/geometric-optics-basics-128.png",
+        "verified":  true,
+        "title":  "Geometric Optics: Basics",
+        "tags":  [
+                     "Mirrors",
+                     "Lenses",
+                     "Focal Length",
+                     "Optics"
+                 ],
+        "category":  "Optics",
+        "description":  "How does a lens or mirror form an image? See how light rays are refracted by a lens or reflected by a mirror. Observe how the image changes when you adjust the focal length, move the object, or move the screen.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/geometric-optics-basics/latest/geometric-optics-basics_en.html",
+        "categories":  [
+                           "Physics",
+                           "Optics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "gravity-and-orbits",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/gravity-and-orbits",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits-128.png",
+        "verified":  true,
+        "title":  "Gravity and Orbits",
+        "tags":  [
+                     "Astronomy",
+                     "Circular Motion",
+                     "Gravitational Force"
+                 ],
+        "category":  "Motion",
+        "description":  "Move the sun, earth, moon and space station to see how it affects their gravitational forces and orbital paths. Visualize the sizes and distances between different heavenly bodies, and turn off gravity to see what would happen without it!",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Forces",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "gravity-force-lab",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/gravity-force-lab",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab-128.png",
+        "verified":  true,
+        "title":  "Gravity Force Lab",
+        "tags":  [
+                     "Inverse Square Law",
+                     "Force Pairs",
+                     "Newton\u0027s Third Law",
+                     "Gravitational Force"
+                 ],
+        "category":  "Motion",
+        "description":  "Visualize the gravitational force that two objects exert on each other. Adjust properties of the objects to see how changing the properties affects the gravitational attraction.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/gravity-force-lab/latest/gravity-force-lab_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Forces",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "gravity-force-lab-basics",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/gravity-force-lab-basics",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/gravity-force-lab-basics/latest/gravity-force-lab-basics-128.png",
+        "verified":  true,
+        "title":  "Gravity Force Lab: Basics",
+        "tags":  [
+                     "Inverse Square Law",
+                     "Force Pairs",
+                     "Newton\u0027s Third Law",
+                     "Gravitational Force"
+                 ],
+        "category":  "Motion",
+        "description":  "Visualize the gravitational force that two objects exert on each other. Discover the factors that affect gravitational attraction, and determine how adjusting these factors will change the gravitational force.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/gravity-force-lab-basics/latest/gravity-force-lab-basics_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Forces",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "hookes-law",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/hookes-law",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/hookes-law/latest/hookes-law-128.png",
+        "verified":  true,
+        "title":  "Hooke\u0027s Law",
+        "tags":  [
+                     "Spring Constant",
+                     "Hooke\u0027s Law",
+                     "Springs",
+                     "Force",
+                     "Potential Energy",
+                     "Vectors"
+                 ],
+        "category":  "Energy",
+        "description":  "Stretch and compress springs to explore the relationships between force, spring constant, displacement, and potential energy! Investigate what happens when two springs are connected in series and parallel.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/hookes-law/latest/hookes-law_en.html",
+        "categories":  [
+                           "Physics",
+                           "Energy",
+                           "Motion",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "john-travoltage",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/john-travoltage",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/john-travoltage/latest/john-travoltage-128.png",
+        "verified":  true,
+        "title":  "John Travoltage",
+        "tags":  [
+                     "Static Electricity"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Play with John’s foot and arm to explore when he gets a shock!",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/john-travoltage/latest/john-travoltage_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "keplers-laws",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/keplers-laws",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/keplers-laws/latest/keplers-laws-128.png",
+        "verified":  true,
+        "title":  "Kepler\u0027s Laws",
+        "tags":  [
+                     "Ellipse",
+                     "Kepler",
+                     "Orbits",
+                     "Astronomy",
+                     "Gravitational Force"
+                 ],
+        "category":  "Motion",
+        "description":  "Interact with the variables to discover how planetary objects moves in elliptical orbits, and the other characteristics of these orbits described by the three Kepler’s Laws. Connect Astronomy with Math, by experimenting with ellipses, areas, and graphs.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/keplers-laws/latest/keplers-laws_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "magnet-and-compass",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/magnet-and-compass",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/magnet-and-compass/latest/magnet-and-compass-128.png",
+        "verified":  true,
+        "title":  "Magnet and Compass",
+        "tags":  [
+                     "Magnets",
+                     "Magnetic Field",
+                     "Magnetism"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Explore the interactions between a compass and bar magnet. Relate the Earth’s magnetic field to a bar magnet. Vary the magnet\u0027s strength, and see how things change both inside and outside. Measure the direction and magnitude of the magnetic field.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/magnet-and-compass/latest/magnet-and-compass_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism",
+                           "Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "magnets-and-electromagnets",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/magnets-and-electromagnets",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/magnets-and-electromagnets/latest/magnets-and-electromagnets-128.png",
+        "verified":  true,
+        "title":  "Magnets and Electromagnets",
+        "tags":  [
+                     "Magnets",
+                     "Electromagnets",
+                     "Magnetic Field"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Explore the interactions between a compass and bar magnet. Discover how you can use a battery and coil to make an electromagnet. Explore the ways to change the magnetic field, and measure its direction and magnitude around the magnet.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/magnets-and-electromagnets/latest/magnets-and-electromagnets_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism",
+                           "Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "masses-and-springs",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/masses-and-springs",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs-128.png",
+        "verified":  true,
+        "title":  "Masses and Springs",
+        "tags":  [
+                     "Periodic Motion",
+                     "Measurement",
+                     "Hooke\u0027s Law",
+                     "Newton\u0027s Laws",
+                     "Conservation of Energy",
+                     "Vectors"
+                 ],
+        "category":  "Energy",
+        "description":  "Hang masses from springs and adjust the spring constant and damping. Transport the lab to different planets, or slow down time. Observe the forces and energy in the system in real-time, and measure the period using the stopwatch.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_en.html",
+        "categories":  [
+                           "Physics",
+                           "Energy",
+                           "Motion",
+                           "Forces",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "masses-and-springs-basics",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/masses-and-springs-basics",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/masses-and-springs-basics/latest/masses-and-springs-basics-128.png",
+        "verified":  true,
+        "title":  "Masses and Springs: Basics",
+        "tags":  [
+                     "Periodic Motion",
+                     "Measurement",
+                     "Hooke\u0027s Law"
+                 ],
+        "category":  "Motion",
+        "description":  "Hang masses from springs and discover how they stretch and oscillate. Compare two mass-spring systems, and experiment with spring constant. Transport the lab to different planets, slow down time, and observe the velocity and acceleration throughout the oscillation.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/masses-and-springs-basics/latest/masses-and-springs-basics_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "models-of-the-hydrogen-atom",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/models-of-the-hydrogen-atom",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/models-of-the-hydrogen-atom/latest/models-of-the-hydrogen-atom-128.png",
+        "verified":  true,
+        "title":  "Models of the Hydrogen Atom",
+        "tags":  [
+                     "Schrodinger Model",
+                     "DeBroglie Wavelength",
+                     "Bohr Model",
+                     "Atomic Structure",
+                     "Quantum Mechanics"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "This simulation is designed for undergraduate level students who are studying atomic structure.  The simulation could also be used by high school students in advanced level physical science courses.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/models-of-the-hydrogen-atom/latest/models-of-the-hydrogen-atom_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Optics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "molecules-and-light",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/molecules-and-light",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/molecules-and-light/latest/molecules-and-light-128.png",
+        "verified":  true,
+        "title":  "Molecules and Light",
+        "tags":  [
+                     "Molecules",
+                     "Absorption",
+                     "Photons",
+                     "Light"
+                 ],
+        "category":  "Optics",
+        "description":  "Turn light source on to explore. Observe what happens in the observation window as you set up different combinations of light source and molecule. Note this simulation is the first to support our pan and zoom feature, so zoom in for a closer look, if you need to.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/molecules-and-light/latest/molecules-and-light_en.html",
+        "categories":  [
+                           "Physics",
+                           "Optics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "my-solar-system",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/my-solar-system",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system-128.png",
+        "verified":  true,
+        "title":  "My Solar System",
+        "tags":  [
+                     "Orbits",
+                     "Astronomy",
+                     "Gravitational Force"
+                 ],
+        "category":  "Motion",
+        "description":  "Build your own system of heavenly bodies and watch the gravitational ballet. With this orbit simulator, you can set initial positions, velocities, and masses of 2, 3, or 4 bodies, and then see them orbit each other.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "ohms-law",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/ohms-law",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law-128.png",
+        "verified":  true,
+        "title":  "Ohm\u0027s Law",
+        "tags":  [
+                     "Ohm\u0027s Law",
+                     "Resistance",
+                     "Voltage",
+                     "Current",
+                     "Circuits"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "See how the equation form of Ohm\u0027s law relates to a simple circuit. Adjust the voltage and resistance, and see the current change according to Ohm\u0027s law.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "particle-in-a-box",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/particle-in-a-box",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/particle-in-a-box/latest/particle-in-a-box-128.png",
+        "verified":  true,
+        "title":  "Particle in a Box",
+        "tags":  [
+                     "Quantum Particles",
+                     "Potential Wells",
+                     "Wave Function",
+                     "Probability Density"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "Explore the properties of quantum \"particles\" bound in an infinite square potential well. Explore how the width of the potential well affects the energy levels and wave functions of bound states and how superposition states evolve in time.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/particle-in-a-box/latest/particle-in-a-box_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "pendulum-lab",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/pendulum-lab",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab-128.png",
+        "verified":  true,
+        "title":  "Pendulum Lab",
+        "tags":  [
+                     "Periodic Motion",
+                     "Simple Harmonic Motion",
+                     "Pendulum",
+                     "Period",
+                     "Conservation of Energy"
+                 ],
+        "category":  "Energy",
+        "description":  "Play with one or two pendulums and discover how the period of a simple pendulum depends on the length of the string, the mass of the pendulum bob, the strength of gravity, and the amplitude of the swing. Observe the energy in the system in real-time, and vary the amount of friction. Measure the period using the stopwatch or period timer. Use the pendulum to find the value of g on Planet X. Notice the anharmonic behavior at large amplitude.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_en.html",
+        "categories":  [
+                           "Physics",
+                           "Energy",
+                           "Motion",
+                           "Forces",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "photoelectric-effect",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/photoelectric-effect",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/photoelectric-effect/latest/photoelectric-effect-128.png",
+        "verified":  true,
+        "title":  "Photoelectric Effect",
+        "tags":  [
+                     "Photons",
+                     "Light",
+                     "Quantum Mechanics"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "See how light knocks electrons off a metal target, and recreate the experiment that spawned the field of quantum mechanics.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/photoelectric-effect/latest/photoelectric-effect_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "plinko-probability",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/plinko-probability",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/plinko-probability/latest/plinko-probability-128.png",
+        "verified":  true,
+        "title":  "Plinko Probability",
+        "tags":  [
+                     "Histograms",
+                     "Probability",
+                     "Statistics"
+                 ],
+        "category":  "Thermodynamics",
+        "description":  "Drop balls through a triangular grid of pegs and see them accumulate in containers. Switch to a histogram view and compare the distribution of balls to an ideal binomial distribution. Adjust the binary probability and develop your knowledge of statistics!",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/plinko-probability/latest/plinko-probability_en.html",
+        "categories":  [
+                           "Physics",
+                           "Thermodynamics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "projectile-data-lab",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/projectile-data-lab",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/projectile-data-lab/latest/projectile-data-lab-128.png",
+        "verified":  true,
+        "title":  "Projectile Data Lab",
+        "tags":  [
+                     "Variability",
+                     "Data",
+                     "Measurement",
+                     "Projectile Motion"
+                 ],
+        "category":  "Motion",
+        "description":  "The Projectile Data Lab simulation allows students to engage in hands-on data collection and analysis through the context of projectile motion.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/projectile-data-lab/latest/projectile-data-lab_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "projectile-motion",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/projectile-motion",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion-128.png",
+        "verified":  true,
+        "title":  "Projectile Motion",
+        "tags":  [
+                     "Parabolic Curve",
+                     "Drag Force",
+                     "Air Resistance",
+                     "Projectile Motion",
+                     "Vectors",
+                     "Kinematics"
+                 ],
+        "category":  "Motion",
+        "description":  "Blast a car out of a cannon, and challenge yourself to hit a target! Learn about projectile motion by firing various objects. Set parameters such as angle, initial speed, and mass. Explore vector representations, and add air resistance to investigate the factors that influence drag.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/projectile-motion/latest/projectile-motion_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "quantum-bound-states",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/quantum-bound-states",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/quantum-bound-states/latest/quantum-bound-states-128.png",
+        "verified":  true,
+        "title":  "Quantum Bound States",
+        "tags":  [
+                     "Quantum Particles",
+                     "Waves",
+                     "Superposition",
+                     "Potential Wells",
+                     "Wave Function",
+                     "Probability Density"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "Explore the properties of quantum \"particles\" bound in potential wells. Explore how the shape of a potential well affects the energy levels and wave functions of bound states in one, two, or many wells, and how superposition states evolve in time.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/quantum-bound-states/latest/quantum-bound-states_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "quantum-coin-toss",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/quantum-coin-toss",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/quantum-coin-toss/latest/quantum-coin-toss-128.png",
+        "verified":  true,
+        "title":  "Quantum Coin Toss",
+        "tags":  [
+                     "Quantum Measurement",
+                     "Probability",
+                     "Quantum Mechanics"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "Compare the similarities and differences between classical biased coins and quantum \"coins\" that can be prepared in a superposition of states!",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/quantum-coin-toss/latest/quantum-coin-toss_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "quantum-measurement",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/quantum-measurement",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/quantum-measurement/latest/quantum-measurement-128.png",
+        "verified":  true,
+        "title":  "Quantum Measurement",
+        "tags":  [
+                     "Spin 1/2 Particles",
+                     "Quantum Measurement",
+                     "Quantum Mechanics"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "Explore 2-level quantum systems and the results of measuring quantum states. Discover the similarities and differences between how a flip of a classical biased coin compares to observations of a quantum \"coin\". Discover how a quantum state can be visualized with the Bloch sphere representation.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/quantum-measurement/latest/quantum-measurement_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "quantum-wave-interference",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/quantum-wave-interference",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/quantum-wave-interference/latest/quantum-wave-interference-128.png",
+        "verified":  true,
+        "title":  "Quantum Wave Interference",
+        "tags":  [
+                     "Quantum Particles",
+                     "Double Slit",
+                     "DeBroglie Wavelength",
+                     "Wave-Particle Duality",
+                     "Interference",
+                     "Wave Function"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "When do photons, electrons, and atoms behave like particles and when do they behave like waves? Watch waves spread out and interfere as they pass through a double slit, then get detected on a screen as tiny dots. Use quantum detectors to explore how measurements change the waves and the patterns they produce on the screen.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/quantum-wave-interference/latest/quantum-wave-interference_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Waves and Sound",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "resistance-in-a-wire",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/resistance-in-a-wire",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/resistance-in-a-wire/latest/resistance-in-a-wire-128.png",
+        "verified":  true,
+        "title":  "Resistance in a Wire",
+        "tags":  [
+                     "Resistivity",
+                     "Resistance",
+                     "Circuits"
+                 ],
+        "category":  "Electricity and Magnetism",
+        "description":  "Observe changes to the equation and wire as you play with the resistivity, length, and area sliders. ",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/resistance-in-a-wire/latest/resistance-in-a-wire_en.html",
+        "categories":  [
+                           "Physics",
+                           "Electricity and Magnetism"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "rutherford-scattering",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/rutherford-scattering",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/rutherford-scattering/latest/rutherford-scattering-128.png",
+        "verified":  true,
+        "title":  "Rutherford Scattering",
+        "tags":  [
+                     "Atomic Nuclei",
+                     "Atomic Structure",
+                     "Quantum Mechanics"
+                 ],
+        "category":  "Quantum Physics",
+        "description":  "How did Rutherford figure out the structure of the atom without being able to see it? Simulate the famous experiment in which he disproved the Plum Pudding model of the atom by observing alpha particles bouncing off atoms and determining that they must have a small core.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/rutherford-scattering/latest/rutherford-scattering_en.html",
+        "categories":  [
+                           "Physics",
+                           "Quantum Physics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "states-of-matter",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/states-of-matter",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/states-of-matter/latest/states-of-matter-128.png",
+        "verified":  true,
+        "title":  "States of Matter",
+        "tags":  [
+                     "States of Matter",
+                     "Atomic Bonding",
+                     "Interaction Potential",
+                     "Dipole"
+                 ],
+        "category":  "Thermodynamics",
+        "description":  "Watch different types of molecules form a solid, liquid, or gas. Add or remove heat and watch the phase change. Change the temperature or volume of a container and see a pressure-temperature diagram respond in real time. Relate the interaction potential to the forces between molecules.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/states-of-matter/latest/states-of-matter_en.html",
+        "categories":  [
+                           "Physics",
+                           "Thermodynamics",
+                           "Forces"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "states-of-matter-basics",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/states-of-matter-basics",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics-128.png",
+        "verified":  true,
+        "title":  "States of Matter: Basics",
+        "tags":  [
+                     "States of Matter",
+                     "Molecules",
+                     "Atoms"
+                 ],
+        "category":  "Thermodynamics",
+        "description":  "Heat, cool and compress atoms and molecules and watch as they change between solid, liquid and gas phases.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_en.html",
+        "categories":  [
+                           "Physics",
+                           "Thermodynamics",
+                           "Modern Physics"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "under-pressure",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/under-pressure",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/under-pressure/latest/under-pressure-128.png",
+        "verified":  true,
+        "title":  "Under Pressure",
+        "tags":  [
+                     "Fluids",
+                     "Density",
+                     "Pressure"
+                 ],
+        "category":  "Gravity",
+        "description":  "Explore pressure under and above water. See how pressure changes as you change fluids, gravity, container shapes, and volume.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/under-pressure/latest/under-pressure_en.html",
+        "categories":  [
+                           "Physics",
+                           "Gravity"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "vector-addition",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/vector-addition",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition-128.png",
+        "verified":  true,
+        "title":  "Vector Addition",
+        "tags":  [
+                     "Equations",
+                     "Vector Components",
+                     "Vector Addition",
+                     "Vectors"
+                 ],
+        "category":  "Motion",
+        "description":  "Explore vectors in 1D or 2D, and discover how vectors add together. Specify vectors in Cartesian or polar coordinates, and see the magnitude, angle, and components of each vector. Experiment with vector equations and compare vector sums and differences.",
+        "language":  "en",
+        "difficulty":  "High school",
+        "url":  "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_en.html",
+        "categories":  [
+                           "Physics",
+                           "Motion"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "wave-interference",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/wave-interference",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/wave-interference/latest/wave-interference-128.png",
+        "verified":  true,
+        "title":  "Wave Interference",
+        "tags":  [
+                     "Waves",
+                     "Diffraction",
+                     "Double Slit",
+                     "Interference"
+                 ],
+        "category":  "Optics",
+        "description":  "Make waves with a dripping faucet, audio speaker, or laser! Add a second source to create an interference pattern. Put up a barrier to explore single-slit diffraction and double-slit interference. Experiment with diffraction through elliptical, rectangular, or irregular apertures.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/wave-interference/latest/wave-interference_en.html",
+        "categories":  [
+                           "Physics",
+                           "Optics",
+                           "Waves and Sound"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "wave-on-a-string",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/wave-on-a-string",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string-128.png",
+        "verified":  true,
+        "title":  "Wave on a String",
+        "tags":  [
+                     "Damping",
+                     "Waves",
+                     "Frequency",
+                     "Amplitude"
+                 ],
+        "category":  "Waves and Sound",
+        "description":  "Explore the wonderful world of waves! Even observe a string vibrate in slow motion. Wiggle the end of the string and make waves, or adjust the frequency and amplitude of an oscillator.",
+        "language":  "en",
+        "difficulty":  "Middle school",
+        "url":  "https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_en.html",
+        "categories":  [
+                           "Physics",
+                           "Waves and Sound"
+                       ],
+        "lastChecked":  "2026-12-01"
+    },
+    {
+        "id":  "waves-intro",
+        "pageUrl":  "https://phet.colorado.edu/en/simulations/waves-intro",
+        "thumbnail":  "https://phet.colorado.edu/sims/html/waves-intro/latest/waves-intro-128.png",
+        "verified":  true,
+        "title":  "Waves Intro",
+        "tags":  [
+                     "Water",
+                     "Wave Speed",
+                     "Sound",
+                     "Frequency",
+                     "Amplitude",
+                     "Wavelength",
+                     "Light"
+                 ],
+        "category":  "Optics",
+        "description":  "Make waves with a dripping faucet, audio speaker, or laser! Adjust frequency and amplitude, and observe the effects. Hear the sound produced by the speaker, and discover what determines the color of light.",
+        "language":  "en",
+        "difficulty":  "Elementary school",
+        "url":  "https://phet.colorado.edu/sims/html/waves-intro/latest/waves-intro_en.html",
+        "categories":  [
+                           "Physics",
+                           "Optics",
+                           "Waves and Sound"
+                       ],
+        "lastChecked":  "2026-12-01"
+    }
+]

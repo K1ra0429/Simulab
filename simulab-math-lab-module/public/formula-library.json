@@ -1,0 +1,3680 @@
+{
+  "format": "lab-studio-formula-library-v1",
+  "generatedAt": "2026-11-25T04:59:15.165Z",
+  "count": 104,
+  "formulas": [
+    {
+      "id": "math-quadratic",
+      "category": "mathematics/algebra",
+      "title": "Quadratic formula",
+      "latex": "x = (-b \\pm  \\sqrt{b^2 - 4ac}) / 2a",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "quadratic coefficient",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "name": "linear coefficient",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "name": "constant term",
+          "unit": ""
+        }
+      ],
+      "description": "Finds the roots of ax² + bx + c = 0.",
+      "conditions": "Valid for real or complex coefficients with a non-zero.",
+      "example": "For x² - 5x + 6 = 0, the roots are x = 2 and x = 3.",
+      "tags": [
+        "algebra"
+      ]
+    },
+    {
+      "id": "math-pythagorean",
+      "category": "mathematics/geometry",
+      "title": "Pythagorean theorem",
+      "latex": "a^2 + b^2 = c^2",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "name": "perpendicular legs",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "name": "hypotenuse.",
+          "unit": ""
+        }
+      ],
+      "description": "Relates the legs and hypotenuse of a right triangle.",
+      "conditions": "The triangle must contain a right angle.",
+      "example": "For legs 3 and 4, the hypotenuse is 5.",
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "id": "math-circle-area",
+      "category": "mathematics/geometry",
+      "title": "Circle area",
+      "latex": "A = \\pi r^2",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "area",
+          "unit": ""
+        },
+        {
+          "symbol": "r",
+          "name": "radius",
+          "unit": ""
+        },
+        {
+          "symbol": "π",
+          "name": "circle constant.",
+          "unit": ""
+        }
+      ],
+      "description": "Area enclosed by a circle.",
+      "conditions": "r is a non-negative radius.",
+      "example": "A circle of radius 2 has area 4π.",
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "id": "math-power-rule",
+      "category": "mathematics/calculus",
+      "title": "Power rule",
+      "latex": "d/dx x^n = nx^n^-^1",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "real exponent",
+          "unit": ""
+        },
+        {
+          "symbol": "x",
+          "name": "independent variable.",
+          "unit": ""
+        }
+      ],
+      "description": "Differentiates a power of the independent variable.",
+      "conditions": "For integer powers, valid wherever the original function is differentiable.",
+      "example": "d/dx(x³) = 3x².",
+      "tags": [
+        "calculus"
+      ]
+    },
+    {
+      "id": "math-fundamental",
+      "category": "mathematics/calculus",
+      "title": "Fundamental theorem of calculus",
+      "latex": "\\int _a_b f(x) dx = F(b) - F(a)",
+      "variables": [
+        {
+          "symbol": "F′ = f",
+          "name": "F′ = f",
+          "unit": ""
+        },
+        {
+          "symbol": "a, b",
+          "name": "integration bounds.",
+          "unit": ""
+        }
+      ],
+      "description": "Connects definite integration with antiderivatives.",
+      "conditions": "f is integrable on [a, b] and F is an antiderivative.",
+      "example": "∫₀¹ 2x dx = 1.",
+      "tags": [
+        "calculus"
+      ]
+    },
+    {
+      "id": "math-determinant",
+      "category": "mathematics/linear-algebra",
+      "title": "2 × 2 determinant",
+      "latex": "det([[a,b],[c,d]]) = ad - bc",
+      "variables": [
+        {
+          "symbol": "a, b, c, d",
+          "name": "entries of a two-by-two matrix.",
+          "unit": ""
+        }
+      ],
+      "description": "Measures signed area scaling and matrix invertibility.",
+      "conditions": "The matrix is square.",
+      "example": "det([[1,2],[3,4]]) = -2.",
+      "tags": [
+        "linear algebra"
+      ]
+    },
+    {
+      "id": "math-probability",
+      "category": "mathematics/probability",
+      "title": "Conditional probability",
+      "latex": "P(A|B) = P(A \\cap  B) / P(B)",
+      "variables": [
+        {
+          "symbol": "A, B",
+          "name": "events",
+          "unit": ""
+        },
+        {
+          "symbol": "P(B) > 0.",
+          "name": "P(B) > 0.",
+          "unit": ""
+        }
+      ],
+      "description": "Probability of A under the condition that B has occurred.",
+      "conditions": "The conditioning event must have positive probability.",
+      "example": "If P(A ∩ B) = 0.2 and P(B) = 0.5, then P(A|B) = 0.4.",
+      "tags": [
+        "probability"
+      ]
+    },
+    {
+      "id": "math-variance",
+      "category": "mathematics/statistics",
+      "title": "Population variance",
+      "latex": "\\sigma ^2 = \\sum (x_i - \\mu )^2 / N",
+      "variables": [
+        {
+          "symbol": "xᵢ",
+          "name": "observation",
+          "unit": ""
+        },
+        {
+          "symbol": "μ",
+          "name": "population mean",
+          "unit": ""
+        },
+        {
+          "symbol": "N",
+          "name": "population size.",
+          "unit": ""
+        }
+      ],
+      "description": "Measures the average squared distance from the population mean.",
+      "conditions": "Use all N observations in the population.",
+      "example": "For values 1, 2, 3 the population variance is 2/3.",
+      "tags": [
+        "statistics"
+      ]
+    },
+    {
+      "id": "math-euler",
+      "category": "mathematics/number-theory",
+      "title": "Euler's identity",
+      "latex": "e^(i\\pi ) + 1 = 0",
+      "variables": [
+        {
+          "symbol": "e",
+          "name": "Euler's number",
+          "unit": ""
+        },
+        {
+          "symbol": "i",
+          "name": "imaginary unit",
+          "unit": ""
+        },
+        {
+          "symbol": "π",
+          "name": "circle constant.",
+          "unit": ""
+        }
+      ],
+      "description": "Links five fundamental mathematical constants.",
+      "conditions": "The exponential is interpreted over the complex numbers.",
+      "example": "e^(iπ) = -1.",
+      "tags": [
+        "number theory"
+      ]
+    },
+    {
+      "id": "math-euler-graph",
+      "category": "mathematics/discrete-mathematics",
+      "title": "Euler's formula for planar graphs",
+      "latex": "V - E + F = 2",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": "vertices",
+          "unit": ""
+        },
+        {
+          "symbol": "E",
+          "name": "edges",
+          "unit": ""
+        },
+        {
+          "symbol": "F",
+          "name": "faces including the outer face.",
+          "unit": ""
+        }
+      ],
+      "description": "Relates vertices, edges, and faces of a connected planar graph.",
+      "conditions": "The graph is connected and planar.",
+      "example": "A cube has 8 - 12 + 6 = 2.",
+      "tags": [
+        "discrete mathematics"
+      ]
+    },
+    {
+      "id": "math-sine-rule",
+      "category": "mathematics/trigonometry",
+      "title": "Pythagorean identity",
+      "latex": "sin^2(x) + cos^2(x) = 1",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": "angle, in radians or degrees according to calculator mode.",
+          "unit": ""
+        }
+      ],
+      "description": "The fundamental relation on the unit circle.",
+      "conditions": "Valid for every real angle.",
+      "example": "At π/4 both squared terms equal 1/2.",
+      "tags": [
+        "trigonometry"
+      ]
+    },
+    {
+      "id": "kinematics-average-speed",
+      "category": "physics/mechanics/kinematics",
+      "title": "Average speed",
+      "latex": "v = s / t",
+      "variables": [
+        {
+          "symbol": "v",
+          "name": "Average speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "s",
+          "name": "Distance",
+          "unit": "m"
+        },
+        {
+          "symbol": "t",
+          "name": "Time",
+          "unit": "s"
+        }
+      ],
+      "description": "Distance travelled per elapsed time.",
+      "conditions": "t > 0; speed is non-negative.",
+      "example": {
+        "s": 100,
+        "t": 20
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "kinematics"
+      ]
+    },
+    {
+      "id": "kinematics-acceleration",
+      "category": "physics/mechanics/kinematics",
+      "title": "Average acceleration",
+      "latex": "a = (v - v_0) / t",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "v",
+          "name": "Final velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v0",
+          "name": "Initial velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "t",
+          "name": "Time",
+          "unit": "s"
+        }
+      ],
+      "description": "Change in velocity over elapsed time.",
+      "conditions": "t > 0; constant average acceleration over the interval.",
+      "example": {
+        "v": 20,
+        "v0": 0,
+        "t": 4
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "kinematics"
+      ]
+    },
+    {
+      "id": "kinematics-position",
+      "category": "physics/mechanics/kinematics",
+      "title": "Uniformly accelerated position",
+      "latex": "x = x_0 + v_0t + \\frac{1}{2}at^2",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": "Final position",
+          "unit": "m"
+        },
+        {
+          "symbol": "x0",
+          "name": "Initial position",
+          "unit": "m"
+        },
+        {
+          "symbol": "v0",
+          "name": "Initial velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "t",
+          "name": "Time",
+          "unit": "s"
+        },
+        {
+          "symbol": "a",
+          "name": "Acceleration",
+          "unit": "m/s²"
+        }
+      ],
+      "description": "Position under constant acceleration in one dimension.",
+      "conditions": "Acceleration is constant; signed coordinates and velocities are allowed.",
+      "example": {
+        "x0": 0,
+        "v0": 2,
+        "t": 3,
+        "a": 2
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "kinematics"
+      ]
+    },
+    {
+      "id": "kinematics-torricelli",
+      "category": "physics/mechanics/kinematics",
+      "title": "Torricelli equation",
+      "latex": "v^2 = v_0^2 + 2as",
+      "variables": [
+        {
+          "symbol": "v",
+          "name": "Final velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v0",
+          "name": "Initial velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "a",
+          "name": "Acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "s",
+          "name": "Displacement",
+          "unit": "m"
+        }
+      ],
+      "description": "Relates velocity and displacement without requiring time.",
+      "conditions": "Constant acceleration; real solutions require a non-negative radicand when solving for velocity.",
+      "example": {
+        "v0": 0,
+        "a": 2,
+        "s": 9
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "kinematics"
+      ]
+    },
+    {
+      "id": "newton-second-law",
+      "category": "physics/mechanics/dynamics",
+      "title": "Newton's second law",
+      "latex": "F = ma",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Net force",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "a",
+          "name": "Acceleration",
+          "unit": "m/s²"
+        }
+      ],
+      "description": "Net force equals mass times acceleration.",
+      "conditions": "Classical mechanics; m > 0.",
+      "example": {
+        "m": 4,
+        "a": 3
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "dynamics"
+      ]
+    },
+    {
+      "id": "weight",
+      "category": "physics/mechanics/dynamics",
+      "title": "Weight near a celestial body",
+      "latex": "F = mg",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Weight",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravitational field strength",
+          "unit": "m/s²"
+        }
+      ],
+      "description": "Gravitational force for a locally uniform gravitational field.",
+      "conditions": "Near Earth's surface g ≈ 9.80665 m/s²; weight is a force, not mass.",
+      "example": {
+        "m": 2,
+        "g": 9.80665
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "dynamics"
+      ]
+    },
+    {
+      "id": "momentum",
+      "category": "physics/mechanics/dynamics",
+      "title": "Linear momentum",
+      "latex": "p = mv",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": "Momentum",
+          "unit": "kg·m/s"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "name": "Velocity",
+          "unit": "m/s"
+        }
+      ],
+      "description": "Momentum of a point mass moving at velocity v.",
+      "conditions": "Classical definition; relativistic speeds require relativistic momentum.",
+      "example": {
+        "m": 3,
+        "v": 5
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "dynamics"
+      ]
+    },
+    {
+      "id": "friction-kinetic",
+      "category": "physics/mechanics/dynamics",
+      "title": "Kinetic friction",
+      "latex": "F = \\mu N",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Friction force magnitude",
+          "unit": "N"
+        },
+        {
+          "symbol": "mu",
+          "name": "Kinetic friction coefficient",
+          "unit": "1"
+        },
+        {
+          "symbol": "N",
+          "name": "Normal force",
+          "unit": "N"
+        }
+      ],
+      "description": "Magnitude of sliding friction in the Coulomb friction model.",
+      "conditions": "Approximate dry-friction model; μ ≥ 0 and N ≥ 0.",
+      "example": {
+        "mu": 0.25,
+        "N": 40
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "dynamics"
+      ]
+    },
+    {
+      "id": "hooke-law",
+      "category": "physics/mechanics/dynamics",
+      "title": "Hooke's law",
+      "latex": "F = -kx",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Restoring force",
+          "unit": "N"
+        },
+        {
+          "symbol": "k",
+          "name": "Spring constant",
+          "unit": "N/m"
+        },
+        {
+          "symbol": "x",
+          "name": "Displacement from equilibrium",
+          "unit": "m"
+        }
+      ],
+      "description": "Restoring force of an ideal linear spring.",
+      "conditions": "Valid within the spring's linear elastic range; sign follows the chosen axis.",
+      "example": {
+        "k": 120,
+        "x": 0.05
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "dynamics"
+      ]
+    },
+    {
+      "id": "work-constant-force",
+      "category": "physics/mechanics/energy",
+      "title": "Work by a constant force",
+      "latex": "W = Fs cos \\theta",
+      "variables": [
+        {
+          "symbol": "W",
+          "name": "Work",
+          "unit": "J"
+        },
+        {
+          "symbol": "F",
+          "name": "Force magnitude",
+          "unit": "N"
+        },
+        {
+          "symbol": "s",
+          "name": "Displacement",
+          "unit": "m"
+        },
+        {
+          "symbol": "theta",
+          "name": "Angle between force and displacement",
+          "unit": "rad"
+        }
+      ],
+      "description": "Work done by a constant force over a straight displacement.",
+      "conditions": "θ is in radians; force and displacement directions must be defined.",
+      "example": {
+        "F": 10,
+        "s": 3,
+        "theta": 0
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "energy"
+      ]
+    },
+    {
+      "id": "kinetic-energy",
+      "category": "physics/mechanics/energy",
+      "title": "Translational kinetic energy",
+      "latex": "E_k = \\frac{1}{2}mv^2",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Kinetic energy",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "name": "Speed",
+          "unit": "m/s"
+        }
+      ],
+      "description": "Kinetic energy of a non-relativistic point mass.",
+      "conditions": "Classical approximation; use relativistic energy near the speed of light.",
+      "example": {
+        "m": 2,
+        "v": 5
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "energy"
+      ]
+    },
+    {
+      "id": "gravitational-potential",
+      "category": "physics/mechanics/energy",
+      "title": "Gravitational potential energy",
+      "latex": "E_p = mgh",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Potential energy change",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravitational field strength",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "h",
+          "name": "Vertical height change",
+          "unit": "m"
+        }
+      ],
+      "description": "Change in gravitational potential energy in a uniform field.",
+      "conditions": "Near-surface, uniform-field approximation; the zero of potential is arbitrary.",
+      "example": {
+        "m": 2,
+        "g": 9.80665,
+        "h": 3
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "energy"
+      ]
+    },
+    {
+      "id": "spring-energy",
+      "category": "physics/mechanics/energy",
+      "title": "Elastic potential energy",
+      "latex": "E = \\frac{1}{2}kx^2",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Elastic energy",
+          "unit": "J"
+        },
+        {
+          "symbol": "k",
+          "name": "Spring constant",
+          "unit": "N/m"
+        },
+        {
+          "symbol": "x",
+          "name": "Extension or compression",
+          "unit": "m"
+        }
+      ],
+      "description": "Energy stored in an ideal linear spring.",
+      "conditions": "Ideal linear spring within its elastic range.",
+      "example": {
+        "k": 100,
+        "x": 0.2
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "energy"
+      ]
+    },
+    {
+      "id": "power-average",
+      "category": "physics/mechanics/energy",
+      "title": "Average power",
+      "latex": "P = W / t",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Average power",
+          "unit": "W"
+        },
+        {
+          "symbol": "W",
+          "name": "Work",
+          "unit": "J"
+        },
+        {
+          "symbol": "t",
+          "name": "Elapsed time",
+          "unit": "s"
+        }
+      ],
+      "description": "Work transferred per unit time.",
+      "conditions": "t > 0.",
+      "example": {
+        "W": 600,
+        "t": 30
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "energy"
+      ]
+    },
+    {
+      "id": "pressure",
+      "category": "physics/mechanics/fluids",
+      "title": "Pressure",
+      "latex": "p = F / A",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": "Pressure",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "F",
+          "name": "Normal force",
+          "unit": "N"
+        },
+        {
+          "symbol": "A",
+          "name": "Area",
+          "unit": "m²"
+        }
+      ],
+      "description": "Normal force distributed over an area.",
+      "conditions": "A > 0; force is the component normal to the surface.",
+      "example": {
+        "F": 100,
+        "A": 0.02
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "fluids"
+      ]
+    },
+    {
+      "id": "density",
+      "category": "physics/mechanics/fluids",
+      "title": "Mass density",
+      "latex": "\\rho = m / V",
+      "variables": [
+        {
+          "symbol": "rho",
+          "name": "Density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "V",
+          "name": "Volume",
+          "unit": "m³"
+        }
+      ],
+      "description": "Mass per unit volume.",
+      "conditions": "V > 0; for non-uniform materials this is average density.",
+      "example": {
+        "m": 2,
+        "V": 0.001
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "fluids"
+      ]
+    },
+    {
+      "id": "hydrostatic-pressure",
+      "category": "physics/mechanics/fluids",
+      "title": "Hydrostatic pressure difference",
+      "latex": "\\Delta p = \\rho gh",
+      "variables": [
+        {
+          "symbol": "dp",
+          "name": "Pressure difference",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "rho",
+          "name": "Fluid density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravitational field strength",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "h",
+          "name": "Depth difference",
+          "unit": "m"
+        }
+      ],
+      "description": "Pressure increase with depth in a static fluid.",
+      "conditions": "Uniform-density fluid at rest; does not include surface pressure.",
+      "example": {
+        "rho": 1000,
+        "g": 9.80665,
+        "h": 2
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "fluids"
+      ]
+    },
+    {
+      "id": "archimedes",
+      "category": "physics/mechanics/fluids",
+      "title": "Archimedes' principle",
+      "latex": "F_b = \\rho gV",
+      "variables": [
+        {
+          "symbol": "Fb",
+          "name": "Buoyant force",
+          "unit": "N"
+        },
+        {
+          "symbol": "rho",
+          "name": "Fluid density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravitational field strength",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "V",
+          "name": "Displaced volume",
+          "unit": "m³"
+        }
+      ],
+      "description": "Buoyant force equals the weight of displaced fluid.",
+      "conditions": "V is the immersed displaced volume.",
+      "example": {
+        "rho": 1000,
+        "g": 9.80665,
+        "V": 0.002
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "fluids"
+      ]
+    },
+    {
+      "id": "wave-speed",
+      "category": "physics/waves",
+      "title": "Wave speed",
+      "latex": "v = \\lambda f",
+      "variables": [
+        {
+          "symbol": "v",
+          "name": "Wave speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "lambda",
+          "name": "Wavelength",
+          "unit": "m"
+        },
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        }
+      ],
+      "description": "Wave propagation speed from wavelength and frequency.",
+      "conditions": "For a periodic wave in a uniform medium.",
+      "example": {
+        "lambda": 0.68,
+        "f": 500
+      },
+      "tags": [
+        "physics",
+        "waves"
+      ]
+    },
+    {
+      "id": "frequency-period",
+      "category": "physics/oscillations",
+      "title": "Frequency and period",
+      "latex": "f = 1 / T",
+      "variables": [
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "T",
+          "name": "Period",
+          "unit": "s"
+        }
+      ],
+      "description": "Frequency is the reciprocal of the period.",
+      "conditions": "T > 0.",
+      "example": {
+        "T": 0.02
+      },
+      "tags": [
+        "physics",
+        "oscillations"
+      ]
+    },
+    {
+      "id": "angular-frequency",
+      "category": "physics/oscillations",
+      "title": "Angular frequency",
+      "latex": "\\omega = 2\\pi f",
+      "variables": [
+        {
+          "symbol": "omega",
+          "name": "Angular frequency",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        }
+      ],
+      "description": "Angular frequency corresponding to cyclic frequency.",
+      "conditions": "f is cycles per second.",
+      "example": {
+        "f": 50
+      },
+      "tags": [
+        "physics",
+        "oscillations"
+      ]
+    },
+    {
+      "id": "pendulum-period",
+      "category": "physics/oscillations",
+      "title": "Simple pendulum period",
+      "latex": "T = 2\\pi \\sqrt{l / g}",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "Period",
+          "unit": "s"
+        },
+        {
+          "symbol": "l",
+          "name": "Pendulum length",
+          "unit": "m"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravitational field strength",
+          "unit": "m/s²"
+        }
+      ],
+      "description": "Small-angle period of an ideal simple pendulum.",
+      "conditions": "Small oscillation angle; massless string and point bob; l > 0 and g > 0.",
+      "example": {
+        "l": 1,
+        "g": 9.80665
+      },
+      "tags": [
+        "physics",
+        "oscillations"
+      ]
+    },
+    {
+      "id": "ideal-gas",
+      "category": "physics/thermodynamics",
+      "title": "Ideal gas law",
+      "latex": "pV = nRT",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": "Absolute pressure",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "V",
+          "name": "Volume",
+          "unit": "m³"
+        },
+        {
+          "symbol": "n",
+          "name": "Amount of substance",
+          "unit": "mol"
+        },
+        {
+          "symbol": "R",
+          "name": "Gas constant",
+          "unit": "J/(mol·K)"
+        },
+        {
+          "symbol": "T",
+          "name": "Absolute temperature",
+          "unit": "K"
+        }
+      ],
+      "description": "Equation of state for a dilute ideal gas.",
+      "conditions": "Use absolute pressure and temperature; R = 8.314462618 J/(mol·K).",
+      "example": {
+        "V": 0.024,
+        "n": 1,
+        "R": 8.314462618,
+        "T": 300
+      },
+      "tags": [
+        "physics",
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "heat-capacity",
+      "category": "physics/thermodynamics",
+      "title": "Sensible heat",
+      "latex": "Q = mc\\Delta T",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": "Heat transferred",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "c",
+          "name": "Specific heat capacity",
+          "unit": "J/(kg·K)"
+        },
+        {
+          "symbol": "dT",
+          "name": "Temperature change",
+          "unit": "K"
+        }
+      ],
+      "description": "Heat transfer for a temperature change without a phase change.",
+      "conditions": "Specific heat capacity is treated as constant over the temperature interval.",
+      "example": {
+        "m": 1,
+        "c": 4184,
+        "dT": 10
+      },
+      "tags": [
+        "physics",
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "carnot-efficiency",
+      "category": "physics/thermodynamics",
+      "title": "Carnot engine efficiency",
+      "latex": "\\eta = 1 - T_{c} / T_{h}",
+      "variables": [
+        {
+          "symbol": "eta",
+          "name": "Thermal efficiency",
+          "unit": "1"
+        },
+        {
+          "symbol": "Tc",
+          "name": "Cold-reservoir temperature",
+          "unit": "K"
+        },
+        {
+          "symbol": "Th",
+          "name": "Hot-reservoir temperature",
+          "unit": "K"
+        }
+      ],
+      "description": "Maximum efficiency for a reversible engine between two reservoirs.",
+      "conditions": "Th > Tc > 0; temperatures must be in kelvin.",
+      "example": {
+        "Tc": 300,
+        "Th": 600
+      },
+      "tags": [
+        "physics",
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "coulomb-force",
+      "category": "physics/electricity/electrostatics",
+      "title": "Coulomb force magnitude",
+      "latex": "F = k|q_1q_2| / r^2",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Force magnitude",
+          "unit": "N"
+        },
+        {
+          "symbol": "k",
+          "name": "Coulomb constant",
+          "unit": "N·m²/C²"
+        },
+        {
+          "symbol": "q1",
+          "name": "First charge",
+          "unit": "C"
+        },
+        {
+          "symbol": "q2",
+          "name": "Second charge",
+          "unit": "C"
+        },
+        {
+          "symbol": "r",
+          "name": "Separation",
+          "unit": "m"
+        }
+      ],
+      "description": "Electrostatic force magnitude between two point charges in vacuum.",
+      "conditions": "Point charges; r > 0; k ≈ 8.9875517923×10⁹ N·m²/C².",
+      "example": {
+        "k": 8987551792.3,
+        "q1": 0.000001,
+        "q2": 0.000002,
+        "r": 0.1
+      },
+      "tags": [
+        "physics",
+        "electricity",
+        "electrostatics"
+      ]
+    },
+    {
+      "id": "ohms-law",
+      "category": "physics/electricity/circuits",
+      "title": "Ohm's law",
+      "latex": "V = IR",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": "Voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "name": "Current",
+          "unit": "A"
+        },
+        {
+          "symbol": "R",
+          "name": "Resistance",
+          "unit": "Ω"
+        }
+      ],
+      "description": "Voltage-current relationship for an ohmic component at fixed conditions.",
+      "conditions": "Applies to ohmic elements; component parameters may vary with temperature or operating point.",
+      "example": {
+        "I": 0.02,
+        "R": 220
+      },
+      "tags": [
+        "physics",
+        "electricity",
+        "circuits"
+      ]
+    },
+    {
+      "id": "electric-power",
+      "category": "physics/electricity/circuits",
+      "title": "Electrical power",
+      "latex": "P = VI",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Power",
+          "unit": "W"
+        },
+        {
+          "symbol": "V",
+          "name": "Voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "name": "Current",
+          "unit": "A"
+        }
+      ],
+      "description": "Instantaneous power for the passive sign convention; also average DC power.",
+      "conditions": "For AC, use instantaneous values or RMS values with the appropriate power factor.",
+      "example": {
+        "V": 12,
+        "I": 0.5
+      },
+      "tags": [
+        "physics",
+        "electricity",
+        "circuits"
+      ]
+    },
+    {
+      "id": "capacitor-energy",
+      "category": "physics/electricity/circuits",
+      "title": "Capacitor energy",
+      "latex": "E = \\frac{1}{2}CV^2",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Stored energy",
+          "unit": "J"
+        },
+        {
+          "symbol": "C",
+          "name": "Capacitance",
+          "unit": "F"
+        },
+        {
+          "symbol": "V",
+          "name": "Voltage",
+          "unit": "V"
+        }
+      ],
+      "description": "Energy stored in an ideal linear capacitor.",
+      "conditions": "Ideal capacitor; C ≥ 0.",
+      "example": {
+        "C": 0.001,
+        "V": 12
+      },
+      "tags": [
+        "physics",
+        "electricity",
+        "circuits"
+      ]
+    },
+    {
+      "id": "snells-law",
+      "category": "physics/optics",
+      "title": "Snell's law",
+      "latex": "n_1 sin \\theta _1 = n_2 sin \\theta _2",
+      "variables": [
+        {
+          "symbol": "n1",
+          "name": "Incident refractive index",
+          "unit": "1"
+        },
+        {
+          "symbol": "theta1",
+          "name": "Incident angle",
+          "unit": "rad"
+        },
+        {
+          "symbol": "n2",
+          "name": "Transmitted refractive index",
+          "unit": "1"
+        },
+        {
+          "symbol": "theta2",
+          "name": "Refracted angle",
+          "unit": "rad"
+        }
+      ],
+      "description": "Refraction at an interface between two transparent media.",
+      "conditions": "Angles measured from the surface normal in radians; total internal reflection may prevent a real transmitted angle.",
+      "example": {
+        "theta1": 0.5235987756,
+        "n2": 1.5,
+        "theta2": 0.3398369095
+      },
+      "tags": [
+        "physics",
+        "optics"
+      ]
+    },
+    {
+      "id": "photon-energy",
+      "category": "physics/modern-physics",
+      "title": "Photon energy",
+      "latex": "E = hf",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Photon energy",
+          "unit": "J"
+        },
+        {
+          "symbol": "h",
+          "name": "Planck constant",
+          "unit": "J·s"
+        },
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        }
+      ],
+      "description": "Energy of a photon with frequency f.",
+      "conditions": "h = 6.62607015×10⁻³⁴ J·s.",
+      "example": {
+        "h": 6.62607015e-34,
+        "f": 500000000000000
+      },
+      "tags": [
+        "physics",
+        "modern physics"
+      ]
+    },
+    {
+      "id": "mass-energy",
+      "category": "physics/modern-physics",
+      "title": "Mass-energy equivalence",
+      "latex": "E = mc^2",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Rest energy",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "c",
+          "name": "Speed of light",
+          "unit": "m/s"
+        }
+      ],
+      "description": "Rest energy equivalent of mass m.",
+      "conditions": "For rest energy; c = 299792458 m/s.",
+      "example": {
+        "m": 0.001,
+        "c": 299792458
+      },
+      "tags": [
+        "physics",
+        "modern physics"
+      ]
+    },
+    {
+      "id": "percent",
+      "category": "mathematics/arithmetic/algebra",
+      "title": "Percentage",
+      "latex": "p = 100a / b",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": "Percentage",
+          "unit": "%"
+        },
+        {
+          "symbol": "a",
+          "name": "Part",
+          "unit": "1"
+        },
+        {
+          "symbol": "b",
+          "name": "Whole",
+          "unit": "1"
+        }
+      ],
+      "description": "Expresses part a as a percentage of whole b.",
+      "conditions": "b ≠ 0; the ratio is dimensionless.",
+      "example": {
+        "a": 25,
+        "b": 80
+      },
+      "tags": [
+        "mathematics",
+        "arithmetic",
+        "algebra"
+      ]
+    },
+    {
+      "id": "arithmetic-mean",
+      "category": "mathematics/statistics",
+      "title": "Arithmetic mean of two values",
+      "latex": "m = (a + b) / 2",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Arithmetic mean",
+          "unit": "same as a and b"
+        },
+        {
+          "symbol": "a",
+          "name": "First value",
+          "unit": "1"
+        },
+        {
+          "symbol": "b",
+          "name": "Second value",
+          "unit": "1"
+        }
+      ],
+      "description": "Mean of two numeric observations.",
+      "conditions": "For a list of n values, divide their sum by n.",
+      "example": {
+        "a": 4,
+        "b": 10
+      },
+      "tags": [
+        "mathematics",
+        "statistics"
+      ]
+    },
+    {
+      "id": "linear-slope",
+      "category": "mathematics/functions/analytic-geometry",
+      "title": "Slope through two points",
+      "latex": "m = (y_2 - y_1) / (x_2 - x_1)",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Slope",
+          "unit": "1"
+        },
+        {
+          "symbol": "x1",
+          "name": "First x-coordinate",
+          "unit": "1"
+        },
+        {
+          "symbol": "y1",
+          "name": "First y-coordinate",
+          "unit": "1"
+        },
+        {
+          "symbol": "x2",
+          "name": "Second x-coordinate",
+          "unit": "1"
+        },
+        {
+          "symbol": "y2",
+          "name": "Second y-coordinate",
+          "unit": "1"
+        }
+      ],
+      "description": "Slope of the unique line through two points with different x-coordinates.",
+      "conditions": "x₂ ≠ x₁; vertical lines have undefined slope.",
+      "example": {
+        "x1": 1,
+        "y1": 2,
+        "x2": 4,
+        "y2": 8
+      },
+      "tags": [
+        "mathematics",
+        "functions",
+        "analytic geometry"
+      ]
+    },
+    {
+      "id": "distance-2d",
+      "category": "mathematics/geometry/analytic-geometry",
+      "title": "Distance between two 2D points",
+      "latex": "d = \\sqrt((x_2 - x_1)^2 + (y_2 - y_1)^2)",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": "Distance",
+          "unit": "same as coordinate units"
+        },
+        {
+          "symbol": "x1",
+          "name": "First x-coordinate",
+          "unit": "1"
+        },
+        {
+          "symbol": "y1",
+          "name": "First y-coordinate",
+          "unit": "1"
+        },
+        {
+          "symbol": "x2",
+          "name": "Second x-coordinate",
+          "unit": "1"
+        },
+        {
+          "symbol": "y2",
+          "name": "Second y-coordinate",
+          "unit": "1"
+        }
+      ],
+      "description": "Euclidean distance between two points in the plane.",
+      "conditions": "Coordinates must use the same length units on both axes.",
+      "example": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 3,
+        "y2": 4
+      },
+      "tags": [
+        "mathematics",
+        "geometry",
+        "analytic geometry"
+      ]
+    },
+    {
+      "id": "pythagorean",
+      "category": "mathematics/geometry",
+      "title": "Pythagorean theorem",
+      "latex": "c^2 = a^2 + b^2",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "First leg",
+          "unit": "m"
+        },
+        {
+          "symbol": "b",
+          "name": "Second leg",
+          "unit": "m"
+        },
+        {
+          "symbol": "c",
+          "name": "Hypotenuse",
+          "unit": "m"
+        }
+      ],
+      "description": "Relates the sides of a right triangle.",
+      "conditions": "a, b are perpendicular legs; side lengths are non-negative.",
+      "example": {
+        "b": 4,
+        "c": 5
+      },
+      "tags": [
+        "mathematics",
+        "geometry"
+      ]
+    },
+    {
+      "id": "circle-area",
+      "category": "mathematics/geometry",
+      "title": "Circle area",
+      "latex": "A = \\pi r^2",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "r",
+          "name": "Radius",
+          "unit": "m"
+        }
+      ],
+      "description": "Area enclosed by a circle of radius r.",
+      "conditions": "r ≥ 0.",
+      "example": {
+        "r": 2
+      },
+      "tags": [
+        "mathematics",
+        "geometry"
+      ]
+    },
+    {
+      "id": "circle-circumference",
+      "category": "mathematics/geometry",
+      "title": "Circle circumference",
+      "latex": "C = 2\\pi r",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Circumference",
+          "unit": "m"
+        },
+        {
+          "symbol": "r",
+          "name": "Radius",
+          "unit": "m"
+        }
+      ],
+      "description": "Distance around a circle.",
+      "conditions": "r ≥ 0.",
+      "example": {
+        "r": 2
+      },
+      "tags": [
+        "mathematics",
+        "geometry"
+      ]
+    },
+    {
+      "id": "triangle-area",
+      "category": "mathematics/geometry",
+      "title": "Triangle area",
+      "latex": "A = \\frac{1}{2}bh",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "b",
+          "name": "Base",
+          "unit": "m"
+        },
+        {
+          "symbol": "h",
+          "name": "Perpendicular height",
+          "unit": "m"
+        }
+      ],
+      "description": "Area of a triangle from a base and its perpendicular height.",
+      "conditions": "b ≥ 0 and h ≥ 0.",
+      "example": {
+        "b": 6,
+        "h": 4
+      },
+      "tags": [
+        "mathematics",
+        "geometry"
+      ]
+    },
+    {
+      "id": "quadratic-discriminant",
+      "category": "mathematics/algebra/equations",
+      "title": "Quadratic discriminant",
+      "latex": "D = b^2 - 4ac",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Discriminant",
+          "unit": "coefficient-dependent"
+        },
+        {
+          "symbol": "a",
+          "name": "Quadratic coefficient",
+          "unit": "1"
+        },
+        {
+          "symbol": "b",
+          "name": "Linear coefficient",
+          "unit": "1"
+        },
+        {
+          "symbol": "c",
+          "name": "Constant coefficient",
+          "unit": "1"
+        }
+      ],
+      "description": "Determines the number and type of roots of ax² + bx + c = 0.",
+      "conditions": "a ≠ 0; D > 0 gives two real roots, D = 0 one repeated real root, D < 0 a complex pair.",
+      "example": {
+        "a": 1,
+        "b": -5,
+        "c": 6
+      },
+      "tags": [
+        "mathematics",
+        "algebra",
+        "equations"
+      ]
+    },
+    {
+      "id": "quadratic-roots",
+      "category": "mathematics/algebra/equations",
+      "title": "Quadratic equation roots",
+      "latex": "x = (-b \\pm  \\sqrtD) / (2a)",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": "Root (+ branch)",
+          "unit": "1"
+        },
+        {
+          "symbol": "a",
+          "name": "Quadratic coefficient",
+          "unit": "1"
+        },
+        {
+          "symbol": "b",
+          "name": "Linear coefficient",
+          "unit": "1"
+        },
+        {
+          "symbol": "c",
+          "name": "Constant coefficient",
+          "unit": "1"
+        }
+      ],
+      "description": "Calculates the plus-branch root of ax² + bx + c = 0; the second branch is also shown when real.",
+      "conditions": "a ≠ 0; real roots require b² − 4ac ≥ 0. The − branch is not included in this single-output equation.",
+      "example": {
+        "a": 1,
+        "b": -5,
+        "c": 6
+      },
+      "tags": [
+        "mathematics",
+        "algebra",
+        "equations"
+      ]
+    },
+    {
+      "id": "arithmetic-sequence",
+      "category": "mathematics/sequences",
+      "title": "Arithmetic sequence term",
+      "latex": "a_n = a_1 + (n - 1)d",
+      "variables": [
+        {
+          "symbol": "an",
+          "name": "Nth term",
+          "unit": "1"
+        },
+        {
+          "symbol": "a1",
+          "name": "First term",
+          "unit": "1"
+        },
+        {
+          "symbol": "n",
+          "name": "Term index",
+          "unit": "1"
+        },
+        {
+          "symbol": "d",
+          "name": "Common difference",
+          "unit": "1"
+        }
+      ],
+      "description": "Term n of a sequence with common difference d.",
+      "conditions": "n is a positive integer.",
+      "example": {
+        "a1": 2,
+        "n": 5,
+        "d": 3
+      },
+      "tags": [
+        "mathematics",
+        "sequences"
+      ]
+    },
+    {
+      "id": "geometric-sequence",
+      "category": "mathematics/sequences",
+      "title": "Geometric sequence term",
+      "latex": "a_n = a_1q^{^n^-^1}",
+      "variables": [
+        {
+          "symbol": "an",
+          "name": "Nth term",
+          "unit": "1"
+        },
+        {
+          "symbol": "a1",
+          "name": "First term",
+          "unit": "1"
+        },
+        {
+          "symbol": "n",
+          "name": "Term index",
+          "unit": "1"
+        },
+        {
+          "symbol": "q",
+          "name": "Common ratio",
+          "unit": "1"
+        }
+      ],
+      "description": "Term n of a sequence with common ratio q.",
+      "conditions": "n is a positive integer.",
+      "example": {
+        "a1": 3,
+        "n": 4,
+        "q": 2
+      },
+      "tags": [
+        "mathematics",
+        "sequences"
+      ]
+    },
+    {
+      "id": "trig-sine-rule",
+      "category": "mathematics/trigonometry",
+      "title": "Sine rule (one side)",
+      "latex": "a / sin A = b / sin B",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Side opposite angle A",
+          "unit": "m"
+        },
+        {
+          "symbol": "A",
+          "name": "Angle opposite side a",
+          "unit": "rad"
+        },
+        {
+          "symbol": "b",
+          "name": "Side opposite angle B",
+          "unit": "m"
+        },
+        {
+          "symbol": "B",
+          "name": "Angle opposite side b",
+          "unit": "rad"
+        }
+      ],
+      "description": "Relates two sides and their opposite angles in a triangle.",
+      "conditions": "A and B are in radians; the equation can admit supplementary-angle solutions.",
+      "example": {
+        "b": 10,
+        "A": 0.5235987756,
+        "B": 0.7853981634
+      },
+      "tags": [
+        "mathematics",
+        "trigonometry"
+      ]
+    },
+    {
+      "id": "matrix-determinant-2x2",
+      "category": "mathematics/linear-algebra",
+      "title": "2×2 determinant",
+      "latex": "det(A) = ad - bc",
+      "variables": [
+        {
+          "symbol": "det",
+          "name": "Determinant",
+          "unit": "1"
+        },
+        {
+          "symbol": "a",
+          "name": "Entry (1,1)",
+          "unit": "1"
+        },
+        {
+          "symbol": "b",
+          "name": "Entry (1,2)",
+          "unit": "1"
+        },
+        {
+          "symbol": "c",
+          "name": "Entry (2,1)",
+          "unit": "1"
+        },
+        {
+          "symbol": "d",
+          "name": "Entry (2,2)",
+          "unit": "1"
+        }
+      ],
+      "description": "Determinant of a two-by-two matrix [[a,b],[c,d]].",
+      "conditions": "A is a square 2×2 matrix; determinant zero means non-invertible.",
+      "example": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 4
+      },
+      "tags": [
+        "mathematics",
+        "linear algebra"
+      ]
+    },
+    {
+      "id": "conditional-probability",
+      "category": "mathematics/probability",
+      "title": "Conditional probability",
+      "latex": "P(A|B) = P(A\\cap B) / P(B)",
+      "variables": [
+        {
+          "symbol": "pAB",
+          "name": "P(A ∩ B)",
+          "unit": "1"
+        },
+        {
+          "symbol": "pA",
+          "name": "P(A)",
+          "unit": "1"
+        },
+        {
+          "symbol": "pBgivenA",
+          "name": "P(B | A)",
+          "unit": "1"
+        },
+        {
+          "symbol": "pB",
+          "name": "P(B)",
+          "unit": "1"
+        }
+      ],
+      "description": "Bayes' rule written as a product relationship for conditional probabilities.",
+      "conditions": "All probabilities lie in [0,1]; pB > 0.",
+      "example": {
+        "pA": 0.2,
+        "pBgivenA": 0.5,
+        "pB": 0.4
+      },
+      "tags": [
+        "mathematics",
+        "probability"
+      ]
+    },
+    {
+      "id": "series-resistance",
+      "category": "engineering/electronics/circuits",
+      "title": "Series resistance",
+      "latex": "R_eq = R_1 + R_2",
+      "variables": [
+        {
+          "symbol": "Req",
+          "name": "Equivalent resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R1",
+          "name": "First resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R2",
+          "name": "Second resistance",
+          "unit": "Ω"
+        }
+      ],
+      "description": "Equivalent resistance of two ideal resistors connected in series.",
+      "conditions": "Ideal two-terminal resistors in series; extend by summing all resistances.",
+      "example": {
+        "R1": 220,
+        "R2": 330
+      },
+      "tags": [
+        "engineering",
+        "electronics",
+        "circuits"
+      ]
+    },
+    {
+      "id": "parallel-resistance",
+      "category": "engineering/electronics/circuits",
+      "title": "Parallel resistance",
+      "latex": "1/R_eq = 1/R_1 + 1/R_2",
+      "variables": [
+        {
+          "symbol": "Req",
+          "name": "Equivalent resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R1",
+          "name": "First resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R2",
+          "name": "Second resistance",
+          "unit": "Ω"
+        }
+      ],
+      "description": "Equivalent resistance of two ideal resistors in parallel.",
+      "conditions": "R₁, R₂ > 0 for passive resistors.",
+      "example": {
+        "R1": 1000,
+        "R2": 1000
+      },
+      "tags": [
+        "engineering",
+        "electronics",
+        "circuits"
+      ]
+    },
+    {
+      "id": "rc-time-constant",
+      "category": "engineering/electronics/transients",
+      "title": "RC time constant",
+      "latex": "\\tau = RC",
+      "variables": [
+        {
+          "symbol": "tau",
+          "name": "Time constant",
+          "unit": "s"
+        },
+        {
+          "symbol": "R",
+          "name": "Resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "C",
+          "name": "Capacitance",
+          "unit": "F"
+        }
+      ],
+      "description": "Characteristic time of a first-order RC circuit.",
+      "conditions": "Ideal lumped first-order circuit; R, C > 0.",
+      "example": {
+        "R": 10000,
+        "C": 0.00001
+      },
+      "tags": [
+        "engineering",
+        "electronics",
+        "transients"
+      ]
+    },
+    {
+      "id": "rc-cutoff",
+      "category": "engineering/electronics/filters",
+      "title": "RC cutoff frequency",
+      "latex": "f_{c} = 1 / (2\\pi RC)",
+      "variables": [
+        {
+          "symbol": "fc",
+          "name": "Cutoff frequency",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "R",
+          "name": "Resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "C",
+          "name": "Capacitance",
+          "unit": "F"
+        }
+      ],
+      "description": "−3 dB corner frequency of a first-order RC low-pass or high-pass filter.",
+      "conditions": "Ideal first-order RC filter; R, C > 0.",
+      "example": {
+        "R": 10000,
+        "C": 1e-8
+      },
+      "tags": [
+        "engineering",
+        "electronics",
+        "filters"
+      ]
+    },
+    {
+      "id": "led-resistor",
+      "category": "engineering/electronics/components",
+      "title": "LED series resistor estimate",
+      "latex": "R = (V_s - V_{f}) / I",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Series resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "Vs",
+          "name": "Supply voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "Vf",
+          "name": "LED forward voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "name": "Target LED current",
+          "unit": "A"
+        }
+      ],
+      "description": "First-order resistor estimate for an LED driven from a DC supply.",
+      "conditions": "Vs > Vf and I > 0; choose a standard resistor above the computed value and verify LED and resistor power ratings. This is not a nonlinear LED model.",
+      "example": {
+        "Vs": 5,
+        "Vf": 2,
+        "I": 0.01
+      },
+      "tags": [
+        "engineering",
+        "electronics",
+        "components"
+      ]
+    },
+    {
+      "id": "voltage-divider",
+      "category": "engineering/electronics/circuits",
+      "title": "Unloaded voltage divider",
+      "latex": "V_o_u_t = V_i_n R_2 / (R_1 + R_2)",
+      "variables": [
+        {
+          "symbol": "Vout",
+          "name": "Output voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "Vin",
+          "name": "Input voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "R1",
+          "name": "Upper resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R2",
+          "name": "Lower resistance",
+          "unit": "Ω"
+        }
+      ],
+      "description": "Output voltage across R₂ in a two-resistor divider.",
+      "conditions": "No output load; R₁ + R₂ ≠ 0.",
+      "example": {
+        "Vin": 12,
+        "R1": 10000,
+        "R2": 10000
+      },
+      "tags": [
+        "engineering",
+        "electronics",
+        "circuits"
+      ]
+    },
+    {
+      "id": "ac-angular-frequency",
+      "category": "engineering/electronics/ac",
+      "title": "AC angular frequency",
+      "latex": "\\omega = 2\\pi f",
+      "variables": [
+        {
+          "symbol": "omega",
+          "name": "Angular frequency",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        }
+      ],
+      "description": "Angular frequency of a sinusoidal electrical signal.",
+      "conditions": "f ≥ 0.",
+      "example": {
+        "f": 60
+      },
+      "tags": [
+        "engineering",
+        "electronics",
+        "ac"
+      ]
+    },
+    {
+      "id": "capacitive-reactance",
+      "category": "engineering/electronics/ac",
+      "title": "Capacitive reactance magnitude",
+      "latex": "X_c = 1 / (2\\pi fC)",
+      "variables": [
+        {
+          "symbol": "Xc",
+          "name": "Capacitive reactance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "C",
+          "name": "Capacitance",
+          "unit": "F"
+        }
+      ],
+      "description": "Magnitude of ideal capacitor reactance for sinusoidal steady state.",
+      "conditions": "f > 0 and C > 0; this is a magnitude, not complex impedance.",
+      "example": {
+        "f": 1000,
+        "C": 0.000001
+      },
+      "tags": [
+        "engineering",
+        "electronics",
+        "ac"
+      ]
+    },
+    {
+      "id": "inductive-reactance",
+      "category": "engineering/electronics/ac",
+      "title": "Inductive reactance magnitude",
+      "latex": "X_l = 2\\pi fL",
+      "variables": [
+        {
+          "symbol": "Xl",
+          "name": "Inductive reactance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "L",
+          "name": "Inductance",
+          "unit": "H"
+        }
+      ],
+      "description": "Magnitude of ideal inductor reactance for sinusoidal steady state.",
+      "conditions": "Ideal inductor and sinusoidal steady state.",
+      "example": {
+        "f": 1000,
+        "L": 0.01
+      },
+      "tags": [
+        "engineering",
+        "electronics",
+        "ac"
+      ]
+    },
+    {
+      "id": "mechanical-stress",
+      "category": "engineering/mechanics/design",
+      "title": "Normal stress",
+      "latex": "\\sigma = F / A",
+      "variables": [
+        {
+          "symbol": "sigma",
+          "name": "Normal stress",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "F",
+          "name": "Axial force",
+          "unit": "N"
+        },
+        {
+          "symbol": "A",
+          "name": "Cross-sectional area",
+          "unit": "m²"
+        }
+      ],
+      "description": "Average normal force divided by cross-sectional area.",
+      "conditions": "Uniform stress approximation; A > 0.",
+      "example": {
+        "F": 1000,
+        "A": 0.0001
+      },
+      "tags": [
+        "engineering",
+        "mechanics",
+        "design"
+      ]
+    },
+    {
+      "id": "strain",
+      "category": "engineering/mechanics/design",
+      "title": "Engineering strain",
+      "latex": "\\epsilon = \\Delta L / L_0",
+      "variables": [
+        {
+          "symbol": "epsilon",
+          "name": "Engineering strain",
+          "unit": "1"
+        },
+        {
+          "symbol": "dL",
+          "name": "Length change",
+          "unit": "m"
+        },
+        {
+          "symbol": "L0",
+          "name": "Original length",
+          "unit": "m"
+        }
+      ],
+      "description": "Change in length relative to original length.",
+      "conditions": "L₀ > 0; small-strain approximation is commonly used in linear elasticity.",
+      "example": {
+        "dL": 0.001,
+        "L0": 1
+      },
+      "tags": [
+        "engineering",
+        "mechanics",
+        "design"
+      ]
+    },
+    {
+      "id": "young-modulus",
+      "category": "engineering/mechanics/design",
+      "title": "Young's modulus (linear elastic)",
+      "latex": "\\sigma = E\\epsilon",
+      "variables": [
+        {
+          "symbol": "sigma",
+          "name": "Normal stress",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "E",
+          "name": "Young's modulus",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "epsilon",
+          "name": "Engineering strain",
+          "unit": "1"
+        }
+      ],
+      "description": "Linear relation between uniaxial stress and strain in an elastic material.",
+      "conditions": "Linear-elastic regime and uniaxial loading.",
+      "example": {
+        "E": 200000000000,
+        "epsilon": 0.0005
+      },
+      "tags": [
+        "engineering",
+        "mechanics",
+        "design"
+      ]
+    },
+    {
+      "id": "beam-second-moment",
+      "category": "engineering/mechanics/design",
+      "title": "Rectangular section second moment",
+      "latex": "I = bh^3 / 12",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Second moment of area",
+          "unit": "m⁴"
+        },
+        {
+          "symbol": "b",
+          "name": "Width",
+          "unit": "m"
+        },
+        {
+          "symbol": "h",
+          "name": "Section height",
+          "unit": "m"
+        }
+      ],
+      "description": "Second moment of area for a rectangle about its centroidal axis parallel to width b.",
+      "conditions": "The axis is through the centroid and parallel to b; swapping axes swaps b and h.",
+      "example": {
+        "b": 0.04,
+        "h": 0.08
+      },
+      "tags": [
+        "engineering",
+        "mechanics",
+        "design"
+      ]
+    },
+    {
+      "id": "rotational-power",
+      "category": "engineering/mechanics/machines",
+      "title": "Rotational mechanical power",
+      "latex": "P = \\tau \\omega",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Power",
+          "unit": "W"
+        },
+        {
+          "symbol": "tau",
+          "name": "Torque",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "omega",
+          "name": "Angular velocity",
+          "unit": "rad/s"
+        }
+      ],
+      "description": "Mechanical power transmitted by torque at angular velocity.",
+      "conditions": "Torque component along the rotation axis; angular velocity in rad/s.",
+      "example": {
+        "tau": 2,
+        "omega": 150
+      },
+      "tags": [
+        "engineering",
+        "mechanics",
+        "machines"
+      ]
+    },
+    {
+      "id": "motor-torque",
+      "category": "engineering/robotics/actuators",
+      "title": "Ideal DC motor torque",
+      "latex": "\\tau = K_tI",
+      "variables": [
+        {
+          "symbol": "tau",
+          "name": "Motor torque",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "Kt",
+          "name": "Torque constant",
+          "unit": "N·m/A"
+        },
+        {
+          "symbol": "I",
+          "name": "Armature current",
+          "unit": "A"
+        }
+      ],
+      "description": "Torque-current relationship for an ideal DC motor below saturation.",
+      "conditions": "Ideal linear motor model; ignores saturation, friction, and thermal limits.",
+      "example": {
+        "Kt": 0.05,
+        "I": 2
+      },
+      "tags": [
+        "engineering",
+        "robotics",
+        "actuators"
+      ]
+    },
+    {
+      "id": "wheel-linear-speed",
+      "category": "engineering/robotics/motion",
+      "title": "Wheel linear speed",
+      "latex": "v = \\omega r",
+      "variables": [
+        {
+          "symbol": "v",
+          "name": "Linear speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "omega",
+          "name": "Angular speed",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "r",
+          "name": "Wheel radius",
+          "unit": "m"
+        }
+      ],
+      "description": "Linear speed at the rim of a rolling wheel.",
+      "conditions": "Rolling without slip; omega in rad/s.",
+      "example": {
+        "omega": 10,
+        "r": 0.05
+      },
+      "tags": [
+        "engineering",
+        "robotics",
+        "motion"
+      ]
+    },
+    {
+      "id": "ultrasonic-distance",
+      "category": "engineering/robotics/sensors",
+      "title": "Ultrasonic time-of-flight distance",
+      "latex": "d = vt / 2",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": "Distance to target",
+          "unit": "m"
+        },
+        {
+          "symbol": "v",
+          "name": "Sound speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "t",
+          "name": "Round-trip travel time",
+          "unit": "s"
+        }
+      ],
+      "description": "Distance estimated from round-trip sound travel time.",
+      "conditions": "Stationary sensor and target; sound speed depends on medium and temperature.",
+      "example": {
+        "v": 343,
+        "t": 0.01
+      },
+      "tags": [
+        "engineering",
+        "robotics",
+        "sensors"
+      ]
+    },
+    {
+      "id": "battery-runtime",
+      "category": "engineering/robotics/power",
+      "title": "Ideal battery runtime estimate",
+      "latex": "t = C / I",
+      "variables": [
+        {
+          "symbol": "t",
+          "name": "Runtime",
+          "unit": "h"
+        },
+        {
+          "symbol": "C",
+          "name": "Capacity",
+          "unit": "Ah"
+        },
+        {
+          "symbol": "I",
+          "name": "Average current",
+          "unit": "A"
+        }
+      ],
+      "description": "First-order runtime estimate from charge capacity and average current.",
+      "conditions": "C is in ampere-hours and result is in hours; ignores rate effects, cutoff voltage, losses, and aging; I > 0.",
+      "example": {
+        "C": 2,
+        "I": 0.5
+      },
+      "tags": [
+        "engineering",
+        "robotics",
+        "power"
+      ]
+    },
+    {
+      "id": "specific-heat",
+      "category": "physics/thermodynamics/heat",
+      "title": "Sensible heat",
+      "latex": "Q = mc\\Delta T",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": "Heat energy",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "c",
+          "name": "Specific heat capacity",
+          "unit": "J/(kg·K)"
+        },
+        {
+          "symbol": "deltaT",
+          "name": "Temperature change",
+          "unit": "K"
+        }
+      ],
+      "description": "Heat transferred when a body's temperature changes without a phase change.",
+      "conditions": "Assumes approximately constant specific heat capacity and no phase transition.",
+      "example": {
+        "m": 2,
+        "c": 4184,
+        "deltaT": 10
+      },
+      "tags": [
+        "physics",
+        "thermodynamics",
+        "heat"
+      ]
+    },
+    {
+      "id": "latent-heat",
+      "category": "physics/thermodynamics/heat",
+      "title": "Latent heat",
+      "latex": "Q = mL",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": "Heat energy",
+          "unit": "J"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "L",
+          "name": "Specific latent heat",
+          "unit": "J/kg"
+        }
+      ],
+      "description": "Energy associated with a phase change at approximately constant temperature.",
+      "conditions": "Use the latent heat for the specified material and phase transition.",
+      "example": {
+        "m": 0.5,
+        "L": 334000
+      },
+      "tags": [
+        "physics",
+        "thermodynamics",
+        "heat"
+      ]
+    },
+    {
+      "id": "pendulum-period-small-angle",
+      "category": "physics/oscillations/mechanics",
+      "title": "Simple pendulum period",
+      "latex": "T = 2\\pi \\sqrt{l/g}",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "Period",
+          "unit": "s"
+        },
+        {
+          "symbol": "l",
+          "name": "Pendulum length",
+          "unit": "m"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravitational acceleration",
+          "unit": "m/s²"
+        }
+      ],
+      "description": "Approximate period of a simple pendulum for small angular oscillations.",
+      "conditions": "Small-angle approximation; ideal point bob and massless inextensible string.",
+      "example": {
+        "l": 1,
+        "g": 9.80665
+      },
+      "tags": [
+        "physics",
+        "oscillations",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "wave-speed-acoustics",
+      "category": "physics/waves/acoustics",
+      "title": "Wave speed",
+      "latex": "v = f\\lambda",
+      "variables": [
+        {
+          "symbol": "v",
+          "name": "Wave speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "lambda",
+          "name": "Wavelength",
+          "unit": "m"
+        }
+      ],
+      "description": "Wave propagation speed equals frequency times wavelength.",
+      "conditions": "Frequency and wavelength must describe the same wave in the same medium.",
+      "example": {
+        "f": 440,
+        "lambda": 0.78
+      },
+      "tags": [
+        "physics",
+        "waves",
+        "acoustics"
+      ]
+    },
+    {
+      "id": "centripetal-acceleration",
+      "category": "physics/mechanics/circular-motion",
+      "title": "Centripetal acceleration",
+      "latex": "a = v^2/r",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Centripetal acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "v",
+          "name": "Tangential speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "r",
+          "name": "Path radius",
+          "unit": "m"
+        }
+      ],
+      "description": "Radial acceleration for motion along a circular path.",
+      "conditions": "Circular-path model; r > 0.",
+      "example": {
+        "v": 12,
+        "r": 4
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "circular motion"
+      ]
+    },
+    {
+      "id": "centripetal-force",
+      "category": "physics/mechanics/circular-motion",
+      "title": "Centripetal force",
+      "latex": "F = mv^2/r",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Radial net force",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "name": "Speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "r",
+          "name": "Radius",
+          "unit": "m"
+        }
+      ],
+      "description": "Net inward radial force required for circular motion at constant speed.",
+      "conditions": "Point-mass model; F is the magnitude of the net radial force.",
+      "example": {
+        "m": 2,
+        "v": 5,
+        "r": 2
+      },
+      "tags": [
+        "physics",
+        "mechanics",
+        "circular motion"
+      ]
+    },
+    {
+      "id": "buoyant-force",
+      "category": "physics/fluids/hydrostatics",
+      "title": "Archimedes' buoyant force",
+      "latex": "F_b = \\rho gV",
+      "variables": [
+        {
+          "symbol": "Fb",
+          "name": "Buoyant force",
+          "unit": "N"
+        },
+        {
+          "symbol": "rho",
+          "name": "Fluid density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravitational acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "V",
+          "name": "Displaced volume",
+          "unit": "m³"
+        }
+      ],
+      "description": "Buoyant force equals the weight of displaced fluid.",
+      "conditions": "Static fluid with locally uniform density and gravitational field.",
+      "example": {
+        "rho": 1000,
+        "g": 9.80665,
+        "V": 0.002
+      },
+      "tags": [
+        "physics",
+        "fluids",
+        "hydrostatics"
+      ]
+    },
+    {
+      "id": "hydrostatic-pressure-gauge",
+      "category": "physics/fluids/hydrostatics",
+      "title": "Hydrostatic gauge pressure",
+      "latex": "p = \\rho gh",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": "Gauge pressure",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "rho",
+          "name": "Fluid density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravitational acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "h",
+          "name": "Depth",
+          "unit": "m"
+        }
+      ],
+      "description": "Gauge pressure increase with depth in a fluid at rest.",
+      "conditions": "Incompressible fluid approximation; does not include surface atmospheric pressure.",
+      "example": {
+        "rho": 1000,
+        "g": 9.80665,
+        "h": 3
+      },
+      "tags": [
+        "physics",
+        "fluids",
+        "hydrostatics"
+      ]
+    },
+    {
+      "id": "volumetric-flow",
+      "category": "engineering/fluids/flow",
+      "title": "Volumetric flow rate",
+      "latex": "Q = Av",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": "Volumetric flow rate",
+          "unit": "m³/s"
+        },
+        {
+          "symbol": "A",
+          "name": "Cross-sectional area",
+          "unit": "m²"
+        },
+        {
+          "symbol": "v",
+          "name": "Mean flow velocity",
+          "unit": "m/s"
+        }
+      ],
+      "description": "Volume flow rate for a uniform velocity profile across a section.",
+      "conditions": "Uses mean velocity normal to the flow area; A > 0.",
+      "example": {
+        "A": 0.01,
+        "v": 2
+      },
+      "tags": [
+        "engineering",
+        "fluids",
+        "flow"
+      ]
+    },
+    {
+      "id": "ideal-gas-state",
+      "category": "physics/thermodynamics/gas-laws",
+      "title": "Ideal gas law",
+      "latex": "pV = nRT",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": "Absolute pressure",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "V",
+          "name": "Volume",
+          "unit": "m³"
+        },
+        {
+          "symbol": "n",
+          "name": "Amount of substance",
+          "unit": "mol"
+        },
+        {
+          "symbol": "R",
+          "name": "Molar gas constant",
+          "unit": "J/(mol·K)"
+        },
+        {
+          "symbol": "T",
+          "name": "Absolute temperature",
+          "unit": "K"
+        }
+      ],
+      "description": "State equation for an ideal gas using absolute pressure and temperature.",
+      "conditions": "Ideal-gas approximation; use absolute pressure and Kelvin. R = 8.31446261815324 J/(mol·K).",
+      "example": {
+        "V": 0.024,
+        "n": 1,
+        "R": 8.31446261815324,
+        "T": 293.15
+      },
+      "tags": [
+        "physics",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    {
+      "id": "ohms-law-dc",
+      "category": "engineering/electrical/dc-circuits",
+      "title": "Ohm's law",
+      "latex": "V = IR",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": "Voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "name": "Current",
+          "unit": "A"
+        },
+        {
+          "symbol": "R",
+          "name": "Resistance",
+          "unit": "Ω"
+        }
+      ],
+      "description": "Voltage across an ohmic component is current multiplied by resistance.",
+      "conditions": "Ohmic component under conditions where its resistance is approximately constant.",
+      "example": {
+        "I": 0.25,
+        "R": 220
+      },
+      "tags": [
+        "engineering",
+        "electrical",
+        "dc circuits"
+      ]
+    },
+    {
+      "id": "electrical-power",
+      "category": "engineering/electrical/dc-circuits",
+      "title": "Electrical power",
+      "latex": "P = VI",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Electrical power",
+          "unit": "W"
+        },
+        {
+          "symbol": "V",
+          "name": "Voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "name": "Current",
+          "unit": "A"
+        }
+      ],
+      "description": "Instantaneous or DC electrical power using voltage and current with consistent sign convention.",
+      "conditions": "For AC circuits, use real power and the appropriate power-factor relation.",
+      "example": {
+        "V": 12,
+        "I": 2
+      },
+      "tags": [
+        "engineering",
+        "electrical",
+        "dc circuits"
+      ]
+    },
+    {
+      "id": "joule-heating",
+      "category": "engineering/electrical/dc-circuits",
+      "title": "Joule heating in a resistor",
+      "latex": "Q = I^2Rt",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": "Heat energy",
+          "unit": "J"
+        },
+        {
+          "symbol": "I",
+          "name": "Current",
+          "unit": "A"
+        },
+        {
+          "symbol": "R",
+          "name": "Resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "t",
+          "name": "Time",
+          "unit": "s"
+        }
+      ],
+      "description": "Electrical energy dissipated as heat by an ideal resistor under constant current.",
+      "conditions": "Constant current and resistance over the interval; Q is non-negative in the passive resistor model.",
+      "example": {
+        "I": 2,
+        "R": 10,
+        "t": 5
+      },
+      "tags": [
+        "engineering",
+        "electrical",
+        "dc circuits"
+      ]
+    },
+    {
+      "id": "parallel-resistors",
+      "category": "engineering/electrical/dc-circuits",
+      "title": "Two resistors in parallel",
+      "latex": "1/R_eq = 1/R_1 + 1/R_2",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Equivalent resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R1",
+          "name": "First resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R2",
+          "name": "Second resistance",
+          "unit": "Ω"
+        }
+      ],
+      "description": "Equivalent resistance of two ideal resistors connected in parallel.",
+      "conditions": "Both resistances are positive and connected across the same two nodes.",
+      "example": {
+        "R1": 100,
+        "R2": 200
+      },
+      "tags": [
+        "engineering",
+        "electrical",
+        "dc circuits"
+      ]
+    },
+    {
+      "id": "voltage-divider-loaded",
+      "category": "engineering/electrical/dc-circuits",
+      "title": "Unloaded voltage divider",
+      "latex": "Vout = Vin \\cdot R_2/(R_1 + R_2)",
+      "variables": [
+        {
+          "symbol": "Vout",
+          "name": "Output voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "Vin",
+          "name": "Input voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "R1",
+          "name": "Upper resistance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "R2",
+          "name": "Lower resistance",
+          "unit": "Ω"
+        }
+      ],
+      "description": "Output voltage at the junction of two series resistors with no load connected.",
+      "conditions": "Ideal source, positive resistances, and negligible load current.",
+      "example": {
+        "Vin": 12,
+        "R1": 1000,
+        "R2": 2000
+      },
+      "tags": [
+        "engineering",
+        "electrical",
+        "dc circuits"
+      ]
+    },
+    {
+      "id": "capacitor-charge",
+      "category": "engineering/electrical/components",
+      "title": "Capacitor charge",
+      "latex": "Q = CV",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": "Charge",
+          "unit": "C"
+        },
+        {
+          "symbol": "C",
+          "name": "Capacitance",
+          "unit": "F"
+        },
+        {
+          "symbol": "V",
+          "name": "Voltage",
+          "unit": "V"
+        }
+      ],
+      "description": "Stored charge on an ideal capacitor at voltage V.",
+      "conditions": "Linear ideal capacitor; Q denotes charge magnitude on one plate.",
+      "example": {
+        "C": 0.0001,
+        "V": 5
+      },
+      "tags": [
+        "engineering",
+        "electrical",
+        "components"
+      ]
+    },
+    {
+      "id": "capacitive-reactance-ac",
+      "category": "engineering/electrical/ac-circuits",
+      "title": "Capacitive reactance",
+      "latex": "Xc = 1/(2\\pi fC)",
+      "variables": [
+        {
+          "symbol": "Xc",
+          "name": "Capacitive reactance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "C",
+          "name": "Capacitance",
+          "unit": "F"
+        }
+      ],
+      "description": "Magnitude of the reactance of an ideal capacitor in sinusoidal steady state.",
+      "conditions": "Sinusoidal steady-state model; f > 0 and C > 0.",
+      "example": {
+        "f": 50,
+        "C": 0.00001
+      },
+      "tags": [
+        "engineering",
+        "electrical",
+        "ac circuits"
+      ]
+    },
+    {
+      "id": "inductive-reactance-ac",
+      "category": "engineering/electrical/ac-circuits",
+      "title": "Inductive reactance",
+      "latex": "XL = 2\\pi fL",
+      "variables": [
+        {
+          "symbol": "XL",
+          "name": "Inductive reactance",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "L",
+          "name": "Inductance",
+          "unit": "H"
+        }
+      ],
+      "description": "Magnitude of the reactance of an ideal inductor in sinusoidal steady state.",
+      "conditions": "Sinusoidal steady-state model; f > 0 and L > 0.",
+      "example": {
+        "f": 50,
+        "L": 0.1
+      },
+      "tags": [
+        "engineering",
+        "electrical",
+        "ac circuits"
+      ]
+    },
+    {
+      "id": "three-phase-power",
+      "category": "engineering/electrical/three-phase",
+      "title": "Balanced three-phase real power",
+      "latex": "P = \\sqrt3 \\cdot VL \\cdot IL \\cdot cos\\phi",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Real power",
+          "unit": "W"
+        },
+        {
+          "symbol": "V",
+          "name": "Line voltage",
+          "unit": "V"
+        },
+        {
+          "symbol": "I",
+          "name": "Line current",
+          "unit": "A"
+        },
+        {
+          "symbol": "phi",
+          "name": "Power-factor angle",
+          "unit": "rad"
+        }
+      ],
+      "description": "Real power in a balanced three-phase system using line-to-line voltage and line current.",
+      "conditions": "Balanced sinusoidal system; phi is in radians; V is line-to-line RMS voltage.",
+      "example": {
+        "V": 400,
+        "I": 10,
+        "phi": 0.35
+      },
+      "tags": [
+        "engineering",
+        "electrical",
+        "three-phase"
+      ]
+    },
+    {
+      "id": "thermal-expansion",
+      "category": "engineering/thermal/materials",
+      "title": "Linear thermal expansion",
+      "latex": "\\Delta L = \\alpha L_0\\Delta T",
+      "variables": [
+        {
+          "symbol": "dL",
+          "name": "Length change",
+          "unit": "m"
+        },
+        {
+          "symbol": "alpha",
+          "name": "Linear expansion coefficient",
+          "unit": "1/K"
+        },
+        {
+          "symbol": "L0",
+          "name": "Original length",
+          "unit": "m"
+        },
+        {
+          "symbol": "deltaT",
+          "name": "Temperature change",
+          "unit": "K"
+        }
+      ],
+      "description": "Approximate change in length for a uniform temperature change.",
+      "conditions": "Small temperature interval and approximately constant expansion coefficient.",
+      "example": {
+        "alpha": 0.000012,
+        "L0": 2,
+        "deltaT": 50
+      },
+      "tags": [
+        "engineering",
+        "thermal",
+        "materials"
+      ]
+    },
+    {
+      "id": "reynolds-number",
+      "category": "engineering/fluids/flow",
+      "title": "Reynolds number",
+      "latex": "Re = \\rho vD/\\mu",
+      "variables": [
+        {
+          "symbol": "Re",
+          "name": "Reynolds number",
+          "unit": "1"
+        },
+        {
+          "symbol": "rho",
+          "name": "Fluid density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "v",
+          "name": "Mean velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "D",
+          "name": "Characteristic diameter",
+          "unit": "m"
+        },
+        {
+          "symbol": "mu",
+          "name": "Dynamic viscosity",
+          "unit": "Pa·s"
+        }
+      ],
+      "description": "Dimensionless ratio of inertial to viscous effects in a flow.",
+      "conditions": "Use consistent SI units and a characteristic length appropriate to the geometry.",
+      "example": {
+        "rho": 1000,
+        "v": 1,
+        "D": 0.02,
+        "mu": 0.001
+      },
+      "tags": [
+        "engineering",
+        "fluids",
+        "flow"
+      ]
+    },
+    {
+      "id": "darcy-weisbach",
+      "category": "engineering/fluids/pipe-flow",
+      "title": "Darcy–Weisbach pressure loss",
+      "latex": "\\Delta p = f(L/D)(\\rho v^2/2)",
+      "variables": [
+        {
+          "symbol": "deltaP",
+          "name": "Pressure loss",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "f",
+          "name": "Darcy friction factor",
+          "unit": "1"
+        },
+        {
+          "symbol": "L",
+          "name": "Pipe length",
+          "unit": "m"
+        },
+        {
+          "symbol": "D",
+          "name": "Pipe inner diameter",
+          "unit": "m"
+        },
+        {
+          "symbol": "rho",
+          "name": "Fluid density",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "v",
+          "name": "Mean velocity",
+          "unit": "m/s"
+        }
+      ],
+      "description": "Pressure loss from wall friction in a straight pipe using the Darcy friction factor.",
+      "conditions": "Straight, full pipe with a defined Darcy friction factor; excludes local fittings and elevation changes.",
+      "example": {
+        "f": 0.025,
+        "L": 20,
+        "D": 0.05,
+        "rho": 998,
+        "v": 1.5
+      },
+      "tags": [
+        "engineering",
+        "fluids",
+        "pipe flow"
+      ]
+    },
+    {
+      "id": "molarity",
+      "category": "science/chemistry/solutions",
+      "title": "Molar concentration",
+      "latex": "c = n/V",
+      "variables": [
+        {
+          "symbol": "c",
+          "name": "Molar concentration",
+          "unit": "mol/L"
+        },
+        {
+          "symbol": "n",
+          "name": "Amount of substance",
+          "unit": "mol"
+        },
+        {
+          "symbol": "V",
+          "name": "Solution volume",
+          "unit": "L"
+        }
+      ],
+      "description": "Amount of dissolved substance per solution volume.",
+      "conditions": "Volume is the final solution volume in litres, not solvent volume.",
+      "example": {
+        "n": 0.5,
+        "V": 1
+      },
+      "tags": [
+        "science",
+        "chemistry",
+        "solutions"
+      ]
+    },
+    {
+      "id": "ph-concentration",
+      "category": "science/chemistry/acids-and-bases",
+      "title": "pH from hydrogen-ion concentration",
+      "latex": "pH = -log_1_0[H^+]",
+      "variables": [
+        {
+          "symbol": "pH",
+          "name": "pH value",
+          "unit": "1"
+        },
+        {
+          "symbol": "H",
+          "name": "Hydrogen-ion concentration",
+          "unit": "mol/L"
+        }
+      ],
+      "description": "Ideal concentration-based pH approximation from hydrogen-ion concentration in mol/L.",
+      "conditions": "Introductory approximation; thermodynamic pH is defined using hydrogen-ion activity, not concentration alone.",
+      "example": {
+        "H": 0.00001
+      },
+      "tags": [
+        "science",
+        "chemistry",
+        "acids and bases"
+      ]
+    },
+    {
+      "id": "bending-stress",
+      "category": "engineering/mechanics/strength-of-materials",
+      "title": "Elastic bending stress",
+      "latex": "\\sigma = My/I",
+      "variables": [
+        {
+          "symbol": "sigma",
+          "name": "Bending stress",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "M",
+          "name": "Bending moment",
+          "unit": "N·m"
+        },
+        {
+          "symbol": "y",
+          "name": "Distance from neutral axis",
+          "unit": "m"
+        },
+        {
+          "symbol": "I",
+          "name": "Second moment of area",
+          "unit": "m⁴"
+        }
+      ],
+      "description": "Normal bending stress at distance y from the neutral axis for a prismatic beam in elastic bending.",
+      "conditions": "Linear elastic beam theory; verify section, boundary conditions, load cases, and applicable design code.",
+      "example": {
+        "M": 500,
+        "y": 0.05,
+        "I": 0.00001
+      },
+      "tags": [
+        "engineering",
+        "mechanics",
+        "strength of materials"
+      ]
+    },
+    {
+      "id": "factor-of-safety",
+      "category": "engineering/mechanics/design",
+      "title": "Factor of safety",
+      "latex": "n = \\sigma _y/\\sigma _a",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Factor of safety",
+          "unit": "1"
+        },
+        {
+          "symbol": "sigmaY",
+          "name": "Yield strength",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "sigmaApplied",
+          "name": "Applied stress",
+          "unit": "Pa"
+        }
+      ],
+      "description": "Ratio of a specified yield strength to a calculated applied stress.",
+      "conditions": "A simplified comparison only; actual design criteria depend on failure modes, reliability, codes, and load combinations.",
+      "example": {
+        "sigmaY": 250000000,
+        "sigmaApplied": 100000000
+      },
+      "tags": [
+        "engineering",
+        "mechanics",
+        "design"
+      ]
+    },
+    {
+      "id": "coulombs-law",
+      "category": "physics/electricity/electrostatics",
+      "title": "Coulomb force magnitude",
+      "latex": "F = k|q_1q_2|/r^2",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Force magnitude",
+          "unit": "N"
+        },
+        {
+          "symbol": "k",
+          "name": "Coulomb constant",
+          "unit": "N·m²/C²"
+        },
+        {
+          "symbol": "q1",
+          "name": "First charge",
+          "unit": "C"
+        },
+        {
+          "symbol": "q2",
+          "name": "Second charge",
+          "unit": "C"
+        },
+        {
+          "symbol": "r",
+          "name": "Separation",
+          "unit": "m"
+        }
+      ],
+      "description": "Magnitude of the electrostatic force between two point charges in vacuum.",
+      "conditions": "Point charges in vacuum; direction is attractive for unlike signs and repulsive for like signs.",
+      "example": {
+        "k": 8987551792.3,
+        "q1": 0.000001,
+        "q2": 0.000002,
+        "r": 0.1
+      },
+      "tags": [
+        "physics",
+        "electricity",
+        "electrostatics"
+      ]
+    },
+    {
+      "id": "lorentz-magnetic-force",
+      "category": "physics/electricity/magnetism",
+      "title": "Magnetic force on a moving charge",
+      "latex": "F = |q|vB sin\\theta",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Magnetic force",
+          "unit": "N"
+        },
+        {
+          "symbol": "q",
+          "name": "Charge",
+          "unit": "C"
+        },
+        {
+          "symbol": "v",
+          "name": "Speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "B",
+          "name": "Magnetic flux density",
+          "unit": "T"
+        },
+        {
+          "symbol": "theta",
+          "name": "Angle between velocity and field",
+          "unit": "rad"
+        }
+      ],
+      "description": "Magnitude of the magnetic component of the Lorentz force on a moving point charge.",
+      "conditions": "theta is in radians; force magnitude is non-negative.",
+      "example": {
+        "q": 0.000001,
+        "v": 1000,
+        "B": 0.2,
+        "theta": 1.57079632679
+      },
+      "tags": [
+        "physics",
+        "electricity",
+        "magnetism"
+      ]
+    }
+  ]
+}

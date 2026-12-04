@@ -1,0 +1,42 @@
+{
+  "format": "simulab-research-v1",
+  "exportedAt": "2026-11-20T03:48:34.691Z",
+  "projects": [],
+  "experiments": [
+    {
+      "id": "mwofu7be-c5gels",
+      "expression": "initial_velocity = 2.0  # m/s\nacceleration = 1.5           # m/s^2\ntime = 4.0                   # s\n\nposition = initial_velocity * time + 0.5 * acceleration * time**2\nvelocity = initial_velocity + acceleration * time\n\nprint(f\"Position: {position:.2f} m\")\nprint(f\"Velocity: {velocity:.2f} m/s\")",
+      "result": "Position: 20.00 m\nVelocity: 8.00 m/s",
+      "type": "Python",
+      "timestamp": 1795146436490
+    },
+    {
+      "id": "mwof01b0-k314uf",
+      "expression": "newton-second-law|F = ma|F",
+      "result": "F = 12",
+      "type": "Scientific formula",
+      "timestamp": 1795145029020
+    },
+    {
+      "id": "mwoeymn1-7d61lo",
+      "expression": "pythagorean|c² = a² + b²|a",
+      "result": "a = 3",
+      "type": "Scientific formula",
+      "timestamp": 1795144963357
+    },
+    {
+      "id": "mwoexvl3-jv9jpt",
+      "expression": "kinematics-torricelli|v² = v₀² + 2as|v",
+      "result": "v = -6; v = 6",
+      "type": "Scientific formula",
+      "timestamp": 1795144928295
+    },
+    {
+      "id": "mwoevri9-6eapeb",
+      "expression": "newton-second-law|F = ma|F",
+      "result": "F = 12",
+      "type": "Scientific formula",
+      "timestamp": 1795144829697
+    }
+  ]
+}
